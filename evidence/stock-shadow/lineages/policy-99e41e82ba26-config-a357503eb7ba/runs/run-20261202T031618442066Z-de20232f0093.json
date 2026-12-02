@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "record_type": "stock_shadow_automation_run",
+  "recorded_at_utc": "2026-12-02T03:16:18.442066+00:00",
+  "status": "gap_recovered_fail_closed_pending_current_state",
+  "lineage_id": "policy-99e41e82ba26-config-a357503eb7ba",
+  "session": "2026-12-01",
+  "gap_recovery_states": [
+    "state-20261130-20261202T031618442066Z-da428c307f41.json"
+  ],
+  "gap_recovery_sessions": [
+    "2026-11-30"
+  ],
+  "gap_recovery_policy": "observed_valuation_only_prior_frozen_target_then_fail_closed_cash",
+  "historical_signal_generation_authorized": false,
+  "action_authorized": false,
+  "data_cost_policy": "no_paid_sources",
+  "record_sha256": "de20232f0093ae8df0828b934456133e88221cfad2b0ac8b2cf4523dc18d2b04"
+}
