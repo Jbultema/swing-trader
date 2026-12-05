@@ -1,0 +1,1257 @@
+{
+  "schema_version": 5,
+  "record_type": "prospective_stock_candidate_screen",
+  "data_cost_policy": "no_paid_sources",
+  "research_status": "candidate_screen_not_portfolio_state",
+  "action_authorized": false,
+  "execution_assumption": "signal_after_regular_close_execute_no_earlier_than_next_open",
+  "as_of_session": "2026-12-04",
+  "recorded_at_utc": "2026-12-05T15:51:27.763166+00:00",
+  "families": [
+    "short_volume",
+    "smooth_momentum",
+    "volume_breakout"
+  ],
+  "top_n_per_family": 10,
+  "portfolio_concentration_policy": {
+    "maximum_positions_per_gics_sector": 3,
+    "application": "entry_cap_leave_unfilled_weight_in_cash",
+    "selection_policy": "preserve raw signal order; do not replace a sector-capped name with a lower-ranked candidate"
+  },
+  "market_state": {
+    "benchmark": "SPY",
+    "close": 728.0800170898438,
+    "moving_average_200": 732.4203857421875,
+    "realized_volatility_20_annualized": 0.27778079029634206,
+    "risk_on": false,
+    "rule": "close_above_200dma_and_20d_annualized_volatility_at_or_below_35pct",
+    "role": "preregistered_shadow_variant_gate_not_retrospective_evidence"
+  },
+  "family_candidates": [
+    {
+      "ticker": "PANW",
+      "signal_family": "short_volume",
+      "gics_sector": "Information Technology",
+      "rank": 1,
+      "score": 0.9657947686116701,
+      "close": 466.6099853515625,
+      "return_21d": 0.3406791572680261,
+      "return_63d": 0.4001379453830054,
+      "return_12_1": 0.797448741250409,
+      "proximity_52w_high": 0.9838073266250728,
+      "volume_ratio_20_126": 1.3034755750205131,
+      "atr_fraction_14d": 0.05707732918921551,
+      "why": [
+        "eligible_current_constituent",
+        "price_and_liquidity_floor_passed",
+        "50_day_average_above_200_day_average",
+        "top_10_short_volume"
+      ]
+    },
+    {
+      "ticker": "DIS",
+      "signal_family": "short_volume",
+      "gics_sector": "Communication Services",
+      "rank": 2,
+      "score": 0.938430583501006,
+      "close": 130.02999877929688,
+      "return_21d": 0.09314839945625097,
+      "return_63d": 0.23473555971691185,
+      "return_12_1": 0.14121821623017117,
+      "proximity_52w_high": 0.9877696701776332,
+      "volume_ratio_20_126": 1.1957390841532052,
+      "atr_fraction_14d": 0.02632910187941223,
+      "why": [
+        "eligible_current_constituent",
+        "price_and_liquidity_floor_passed",
+        "50_day_average_above_200_day_average",
+        "top_10_short_volume"
+      ]
+    },
+    {
+      "ticker": "MSI",
+      "signal_family": "short_volume",
+      "gics_sector": "Information Technology",
+      "rank": 3,
+      "score": 0.9374245472837022,
+      "close": 566.969970703125,
+      "return_21d": 0.14080762559372317,
+      "return_63d": 0.21447734218601933,
+      "return_12_1": 0.33822308533446654,
+      "proximity_52w_high": 0.9868585104583735,
+      "volume_ratio_20_126": 1.1204578433047991,
+      "atr_fraction_14d": 0.02069648138985811,
+      "why": [
+        "eligible_current_constituent",
+        "price_and_liquidity_floor_passed",
+        "50_day_average_above_200_day_average",
+        "top_10_short_volume"
+      ]
+    },
+    {
+      "ticker": "TRGP",
+      "signal_family": "short_volume",
+      "gics_sector": "Energy",
+      "rank": 4,
+      "score": 0.9293762575452715,
+      "close": 312.0899963378906,
+      "return_21d": 0.09505261872944071,
+      "return_63d": 0.08030994076370712,
+      "return_12_1": 0.652452514161217,
+      "proximity_52w_high": 0.9857548651968427,
+      "volume_ratio_20_126": 1.1541655318600241,
+      "atr_fraction_14d": 0.030224790603128788,
+      "why": [
+        "eligible_current_constituent",
+        "price_and_liquidity_floor_passed",
+        "50_day_average_above_200_day_average",
+        "top_10_short_volume"
+      ]
+    },
+    {
+      "ticker": "REGN",
+      "signal_family": "short_volume",
+      "gics_sector": "Health Care",
+      "rank": 5,
+      "score": 0.9229376257545272,
+      "close": 1018.8400268554688,
+      "return_21d": 0.09585385897353915,
+      "return_63d": 0.2321537948019856,
+      "return_12_1": 0.2910179825451318,
+      "proximity_52w_high": 0.9962354422388537,
+      "volume_ratio_20_126": 1.0636869633869537,
+      "atr_fraction_14d": 0.026085621433025473,
+      "why": [
+        "eligible_current_constituent",
+        "price_and_liquidity_floor_passed",
+        "50_day_average_above_200_day_average",
+        "top_10_short_volume"
+      ]
+    },
+    {
+      "ticker": "COST",
+      "signal_family": "short_volume",
+      "gics_sector": "Consumer Staples",
+      "rank": 6,
+      "score": 0.9223340040241449,
+      "close": 1105.0400390625,
+      "return_21d": 0.08563373961053733,
+      "return_63d": 0.2424510788957137,
+      "return_12_1": 0.14137240588516553,
+      "proximity_52w_high": 0.9880102707364559,
+      "volume_ratio_20_126": 1.1161755166165985,
+      "atr_fraction_14d": 0.01604891329502326,
+      "why": [
+        "eligible_current_constituent",
+        "price_and_liquidity_floor_passed",
+        "50_day_average_above_200_day_average",
+        "top_10_short_volume"
+      ]
+    },
+    {
+      "ticker": "GEN",
+      "signal_family": "short_volume",
+      "gics_sector": "Information Technology",
+      "rank": 7,
+      "score": 0.9104627766599598,
+      "close": 32.27000045776367,
+      "return_21d": 0.04898793849261174,
+      "return_63d": 0.05720189120379282,
+      "return_12_1": 0.1533245707729065,
+      "proximity_52w_high": 0.9941466841630359,
+      "volume_ratio_20_126": 1.220660964594857,
+      "atr_fraction_14d": 0.035315861032754,
+      "why": [
+        "eligible_current_constituent",
+        "price_and_liquidity_floor_passed",
+        "50_day_average_above_200_day_average",
+        "top_10_short_volume"
+      ]
+    },
+    {
+      "ticker": "LYV",
+      "signal_family": "short_volume",
+      "gics_sector": "Communication Services",
+      "rank": 8,
+      "score": 0.9096579476861167,
+      "close": 191.64999389648438,
+      "return_21d": 0.04623868085689131,
+      "return_63d": 0.10461091582988113,
+      "return_12_1": 0.346812734902173,
+      "proximity_52w_high": 0.9933654754165263,
+      "volume_ratio_20_126": 1.2849581225243454,
+      "atr_fraction_14d": 0.023916354103462774,
+      "why": [
+        "eligible_current_constituent",
+        "price_and_liquidity_floor_passed",
+        "50_day_average_above_200_day_average",
+        "top_10_short_volume"
+      ]
+    },
+    {
+      "ticker": "BIIB",
+      "signal_family": "short_volume",
+      "gics_sector": "Health Care",
+      "rank": 9,
+      "score": 0.9082494969818913,
+      "close": 301.5400085449219,
+      "return_21d": 0.18501925877882552,
+      "return_63d": 0.3654847894065325,
+      "return_12_1": 0.40780086702001217,
+      "proximity_52w_high": 0.9700811095659021,
+      "volume_ratio_20_126": 1.143943918187095,
+      "atr_fraction_14d": 0.03794568421228562,
+      "why": [
+        "eligible_current_constituent",
+        "price_and_liquidity_floor_passed",
+        "50_day_average_above_200_day_average",
+        "top_10_short_volume"
+      ]
+    },
+    {
+      "ticker": "EXPD",
+      "signal_family": "short_volume",
+      "gics_sector": "Industrials",
+      "rank": 10,
+      "score": 0.9040241448692152,
+      "close": 206.97000122070312,
+      "return_21d": 0.0512177793939248,
+      "return_63d": 0.10071638338176214,
+      "return_12_1": 0.34181094062558626,
+      "proximity_52w_high": 0.9884898098867739,
+      "volume_ratio_20_126": 1.196492831516772,
+      "atr_fraction_14d": 0.025863633497481806,
+      "why": [
+        "eligible_current_constituent",
+        "price_and_liquidity_floor_passed",
+        "50_day_average_above_200_day_average",
+        "top_10_short_volume"
+      ]
+    },
+    {
+      "ticker": "HST",
+      "signal_family": "smooth_momentum",
+      "gics_sector": "Real Estate",
+      "rank": 1,
+      "score": 0.9361167002012072,
+      "close": 25.799999237060547,
+      "return_21d": -0.011872897971825891,
+      "return_63d": 0.18059030955580768,
+      "return_12_1": 0.5960182206744262,
+      "proximity_52w_high": 0.9851087709414167,
+      "volume_ratio_20_126": 0.7979426687384783,
+      "atr_fraction_14d": 0.02234219778741215,
+      "why": [
+        "eligible_current_constituent",
+        "price_and_liquidity_floor_passed",
+        "50_day_average_above_200_day_average",
+        "top_10_smooth_momentum"
+      ]
+    },
+    {
+      "ticker": "MRNA",
+      "signal_family": "smooth_momentum",
+      "gics_sector": "Health Care",
+      "rank": 2,
+      "score": 0.9356136820925554,
+      "close": 253.33999633789062,
+      "return_21d": -0.01950618642958757,
+      "return_63d": 0.7405701891177736,
+      "return_12_1": 9.261318576302882,
+      "proximity_52w_high": 0.9022080033873644,
+      "volume_ratio_20_126": 0.6660142364638438,
+      "atr_fraction_14d": 0.06616179472368967,
+      "why": [
+        "eligible_current_constituent",
+        "price_and_liquidity_floor_passed",
+        "50_day_average_above_200_day_average",
+        "top_10_smooth_momentum"
+      ]
+    },
+    {
+      "ticker": "VTRS",
+      "signal_family": "smooth_momentum",
+      "gics_sector": "Health Care",
+      "rank": 3,
+      "score": 0.9139839034205232,
+      "close": 20.459999084472656,
+      "return_21d": 0.07106368371160121,
+      "return_63d": 0.2195405121488696,
+      "return_12_1": 0.8148596408666127,
+      "proximity_52w_high": 0.9710302788716894,
+      "volume_ratio_20_126": 1.074228026267802,
+      "atr_fraction_14d": 0.027594285773470183,
+      "why": [
+        "eligible_current_constituent",
+        "price_and_liquidity_floor_passed",
+        "50_day_average_above_200_day_average",
+        "top_10_smooth_momentum"
+      ]
+    },
+    {
+      "ticker": "OKTA",
+      "signal_family": "smooth_momentum",
+      "gics_sector": "Information Technology",
+      "rank": 4,
+      "score": 0.9129778672032193,
+      "close": 228.41000366210938,
+      "return_21d": 0.19555090297606692,
+      "return_63d": 0.33886281061160184,
+      "return_12_1": 1.2127636223666922,
+      "proximity_52w_high": 0.9323237623605126,
+      "volume_ratio_20_126": 1.024807207716036,
+      "atr_fraction_14d": 0.07630326330051858,
+      "why": [
+        "eligible_current_constituent",
+        "price_and_liquidity_floor_passed",
+        "50_day_average_above_200_day_average",
+        "top_10_smooth_momentum"
+      ]
+    },
+    {
+      "ticker": "CRL",
+      "signal_family": "smooth_momentum",
+      "gics_sector": "Health Care",
+      "rank": 5,
+      "score": 0.9114688128772636,
+      "close": 363.489990234375,
+      "return_21d": 0.11400895128644928,
+      "return_63d": 0.2599306420602252,
+      "return_12_1": 0.766881528023927,
+      "proximity_52w_high": 0.9574848814876481,
+      "volume_ratio_20_126": 0.8189773791885232,
+      "atr_fraction_14d": 0.040521857160608084,
+      "why": [
+        "eligible_current_constituent",
+        "price_and_liquidity_floor_passed",
+        "50_day_average_above_200_day_average",
+        "top_10_smooth_momentum"
+      ]
+    },
+    {
+      "ticker": "CRWD",
+      "signal_family": "smooth_momentum",
+      "gics_sector": "Information Technology",
+      "rank": 6,
+      "score": 0.8863179074446681,
+      "close": 267.30999755859375,
+      "return_21d": 0.10917011435101132,
+      "return_63d": 0.2543875640657891,
+      "return_12_1": 0.8390980625176918,
+      "proximity_52w_high": 0.9314262052843402,
+      "volume_ratio_20_126": 1.216642466444131,
+      "atr_fraction_14d": 0.06349985528708073,
+      "why": [
+        "eligible_current_constituent",
+        "price_and_liquidity_floor_passed",
+        "50_day_average_above_200_day_average",
+        "top_10_smooth_momentum"
+      ]
+    },
+    {
+      "ticker": "MO",
+      "signal_family": "smooth_momentum",
+      "gics_sector": "Consumer Staples",
+      "rank": 7,
+      "score": 0.8812877263581489,
+      "close": 79.27999877929688,
+      "return_21d": 0.01627992062926209,
+      "return_63d": 0.16936988722208102,
+      "return_12_1": 0.4258842724539156,
+      "proximity_52w_high": 0.9913717340143341,
+      "volume_ratio_20_126": 0.8622617223028239,
+      "atr_fraction_14d": 0.022181781683062937,
+      "why": [
+        "eligible_current_constituent",
+        "price_and_liquidity_floor_passed",
+        "50_day_average_above_200_day_average",
+        "top_10_smooth_momentum"
+      ]
+    },
+    {
+      "ticker": "HUM",
+      "signal_family": "smooth_momentum",
+      "gics_sector": "Health Care",
+      "rank": 8,
+      "score": 0.8785211267605634,
+      "close": 429.6099853515625,
+      "return_21d": 0.02920313241266892,
+      "return_63d": 0.07217823061109341,
+      "return_12_1": 0.6459074204233506,
+      "proximity_52w_high": 0.9281439494534435,
+      "volume_ratio_20_126": 1.3051286994923617,
+      "atr_fraction_14d": 0.04923402882541108,
+      "why": [
+        "eligible_current_constituent",
+        "price_and_liquidity_floor_passed",
+        "50_day_average_above_200_day_average",
+        "top_10_smooth_momentum"
+      ]
+    },
+    {
+      "ticker": "RVTY",
+      "signal_family": "smooth_momentum",
+      "gics_sector": "Health Care",
+      "rank": 9,
+      "score": 0.8717303822937625,
+      "close": 157.52999877929688,
+      "return_21d": -0.011917418200904195,
+      "return_63d": 0.21026031669218748,
+      "return_12_1": 0.5477711431539625,
+      "proximity_52w_high": 0.9172586103449683,
+      "volume_ratio_20_126": 0.7104001918692072,
+      "atr_fraction_14d": 0.03569388226764335,
+      "why": [
+        "eligible_current_constituent",
+        "price_and_liquidity_floor_passed",
+        "50_day_average_above_200_day_average",
+        "top_10_smooth_momentum"
+      ]
+    },
+    {
+      "ticker": "FTNT",
+      "signal_family": "smooth_momentum",
+      "gics_sector": "Information Technology",
+      "rank": 10,
+      "score": 0.8712273641851106,
+      "close": 178.25,
+      "return_21d": 0.37761806044386215,
+      "return_63d": 0.14050807893799844,
+      "return_12_1": 0.5634363949950214,
+      "proximity_52w_high": 0.9042256155067004,
+      "volume_ratio_20_126": 1.0528421653148592,
+      "atr_fraction_14d": 0.04686435156034769,
+      "why": [
+        "eligible_current_constituent",
+        "price_and_liquidity_floor_passed",
+        "50_day_average_above_200_day_average",
+        "top_10_smooth_momentum"
+      ]
+    },
+    {
+      "ticker": "PANW",
+      "signal_family": "volume_breakout",
+      "gics_sector": "Information Technology",
+      "rank": 1,
+      "score": 0.9562374245472838,
+      "close": 466.6099853515625,
+      "return_21d": 0.3406791572680261,
+      "return_63d": 0.4001379453830054,
+      "return_12_1": 0.797448741250409,
+      "proximity_52w_high": 0.9838073266250728,
+      "volume_ratio_20_126": 1.3034755750205131,
+      "atr_fraction_14d": 0.05707732918921551,
+      "why": [
+        "eligible_current_constituent",
+        "price_and_liquidity_floor_passed",
+        "50_day_average_above_200_day_average",
+        "top_10_volume_breakout"
+      ]
+    },
+    {
+      "ticker": "DIS",
+      "signal_family": "volume_breakout",
+      "gics_sector": "Communication Services",
+      "rank": 2,
+      "score": 0.9439637826961771,
+      "close": 130.02999877929688,
+      "return_21d": 0.09314839945625097,
+      "return_63d": 0.23473555971691185,
+      "return_12_1": 0.14121821623017117,
+      "proximity_52w_high": 0.9877696701776332,
+      "volume_ratio_20_126": 1.1957390841532052,
+      "atr_fraction_14d": 0.02632910187941223,
+      "why": [
+        "eligible_current_constituent",
+        "price_and_liquidity_floor_passed",
+        "50_day_average_above_200_day_average",
+        "top_10_volume_breakout"
+      ]
+    },
+    {
+      "ticker": "COST",
+      "signal_family": "volume_breakout",
+      "gics_sector": "Consumer Staples",
+      "rank": 3,
+      "score": 0.9332997987927566,
+      "close": 1105.0400390625,
+      "return_21d": 0.08563373961053733,
+      "return_63d": 0.2424510788957137,
+      "return_12_1": 0.14137240588516553,
+      "proximity_52w_high": 0.9880102707364559,
+      "volume_ratio_20_126": 1.1161755166165985,
+      "atr_fraction_14d": 0.01604891329502326,
+      "why": [
+        "eligible_current_constituent",
+        "price_and_liquidity_floor_passed",
+        "50_day_average_above_200_day_average",
+        "top_10_volume_breakout"
+      ]
+    },
+    {
+      "ticker": "REGN",
+      "signal_family": "volume_breakout",
+      "gics_sector": "Health Care",
+      "rank": 4,
+      "score": 0.9307847082494969,
+      "close": 1018.8400268554688,
+      "return_21d": 0.09585385897353915,
+      "return_63d": 0.2321537948019856,
+      "return_12_1": 0.2910179825451318,
+      "proximity_52w_high": 0.9962354422388537,
+      "volume_ratio_20_126": 1.0636869633869537,
+      "atr_fraction_14d": 0.026085621433025473,
+      "why": [
+        "eligible_current_constituent",
+        "price_and_liquidity_floor_passed",
+        "50_day_average_above_200_day_average",
+        "top_10_volume_breakout"
+      ]
+    },
+    {
+      "ticker": "ED",
+      "signal_family": "volume_breakout",
+      "gics_sector": "Utilities",
+      "rank": 5,
+      "score": 0.9216297786720322,
+      "close": 121.69000244140625,
+      "return_21d": 0.019144787849302958,
+      "return_63d": 0.14272646491300778,
+      "return_12_1": 0.2780034419191455,
+      "proximity_52w_high": 0.9933066714511001,
+      "volume_ratio_20_126": 1.2922518894585355,
+      "atr_fraction_14d": 0.01790139930685831,
+      "why": [
+        "eligible_current_constituent",
+        "price_and_liquidity_floor_passed",
+        "50_day_average_above_200_day_average",
+        "top_10_volume_breakout"
+      ]
+    },
+    {
+      "ticker": "MSI",
+      "signal_family": "volume_breakout",
+      "gics_sector": "Information Technology",
+      "rank": 6,
+      "score": 0.9209255533199194,
+      "close": 566.969970703125,
+      "return_21d": 0.14080762559372317,
+      "return_63d": 0.21447734218601933,
+      "return_12_1": 0.33822308533446654,
+      "proximity_52w_high": 0.9868585104583735,
+      "volume_ratio_20_126": 1.1204578433047991,
+      "atr_fraction_14d": 0.02069648138985811,
+      "why": [
+        "eligible_current_constituent",
+        "price_and_liquidity_floor_passed",
+        "50_day_average_above_200_day_average",
+        "top_10_volume_breakout"
+      ]
+    },
+    {
+      "ticker": "DD",
+      "signal_family": "volume_breakout",
+      "gics_sector": "Industrials",
+      "rank": 7,
+      "score": 0.9065392354124748,
+      "close": 160.72000122070312,
+      "return_21d": 0.07036075295331345,
+      "return_63d": 0.2260466584557319,
+      "return_12_1": 0.2826006175163871,
+      "proximity_52w_high": 0.9884378547832549,
+      "volume_ratio_20_126": 1.041200634247799,
+      "atr_fraction_14d": 0.02713441228866721,
+      "why": [
+        "eligible_current_constituent",
+        "price_and_liquidity_floor_passed",
+        "50_day_average_above_200_day_average",
+        "top_10_volume_breakout"
+      ]
+    },
+    {
+      "ticker": "VLTO",
+      "signal_family": "volume_breakout",
+      "gics_sector": "Industrials",
+      "rank": 8,
+      "score": 0.9032193158953722,
+      "close": 120.33000183105469,
+      "return_21d": 0.02828580826304794,
+      "return_63d": 0.25108576364775015,
+      "return_12_1": 0.15168238768332687,
+      "proximity_52w_high": 0.9863114904184811,
+      "volume_ratio_20_126": 1.0316133000211187,
+      "atr_fraction_14d": 0.018307987795070323,
+      "why": [
+        "eligible_current_constituent",
+        "price_and_liquidity_floor_passed",
+        "50_day_average_above_200_day_average",
+        "top_10_volume_breakout"
+      ]
+    },
+    {
+      "ticker": "WAT",
+      "signal_family": "volume_breakout",
+      "gics_sector": "Health Care",
+      "rank": 9,
+      "score": 0.8929577464788732,
+      "close": 486.44000244140625,
+      "return_21d": 0.04029083852004889,
+      "return_63d": 0.18823586066606413,
+      "return_12_1": 0.17599721303176286,
+      "proximity_52w_high": 0.9883576592843979,
+      "volume_ratio_20_126": 1.049319696939364,
+      "atr_fraction_14d": 0.02977315925476194,
+      "why": [
+        "eligible_current_constituent",
+        "price_and_liquidity_floor_passed",
+        "50_day_average_above_200_day_average",
+        "top_10_volume_breakout"
+      ]
+    },
+    {
+      "ticker": "BIIB",
+      "signal_family": "volume_breakout",
+      "gics_sector": "Health Care",
+      "rank": 10,
+      "score": 0.8901408450704225,
+      "close": 301.5400085449219,
+      "return_21d": 0.18501925877882552,
+      "return_63d": 0.3654847894065325,
+      "return_12_1": 0.40780086702001217,
+      "proximity_52w_high": 0.9700811095659021,
+      "volume_ratio_20_126": 1.143943918187095,
+      "atr_fraction_14d": 0.03794568421228562,
+      "why": [
+        "eligible_current_constituent",
+        "price_and_liquidity_floor_passed",
+        "50_day_average_above_200_day_average",
+        "top_10_volume_breakout"
+      ]
+    }
+  ],
+  "consensus_method": "agreement_count_desc_then_mean_family_rank_asc_then_mean_score_desc",
+  "consensus_candidates": [
+    {
+      "rank": 1,
+      "ticker": "PANW",
+      "agreement_count": 2,
+      "signal_families": [
+        "short_volume",
+        "volume_breakout"
+      ],
+      "mean_family_rank": 1.0,
+      "mean_score": 0.961016096579477,
+      "gics_sector": "Information Technology",
+      "why": [
+        "top_10_consensus",
+        "appears_in_2_of_3_families"
+      ]
+    },
+    {
+      "rank": 2,
+      "ticker": "DIS",
+      "agreement_count": 2,
+      "signal_families": [
+        "short_volume",
+        "volume_breakout"
+      ],
+      "mean_family_rank": 2.0,
+      "mean_score": 0.9411971830985916,
+      "gics_sector": "Communication Services",
+      "why": [
+        "top_10_consensus",
+        "appears_in_2_of_3_families"
+      ]
+    },
+    {
+      "rank": 3,
+      "ticker": "MSI",
+      "agreement_count": 2,
+      "signal_families": [
+        "short_volume",
+        "volume_breakout"
+      ],
+      "mean_family_rank": 4.5,
+      "mean_score": 0.9291750503018108,
+      "gics_sector": "Information Technology",
+      "why": [
+        "top_10_consensus",
+        "appears_in_2_of_3_families"
+      ]
+    },
+    {
+      "rank": 4,
+      "ticker": "COST",
+      "agreement_count": 2,
+      "signal_families": [
+        "short_volume",
+        "volume_breakout"
+      ],
+      "mean_family_rank": 4.5,
+      "mean_score": 0.9278169014084507,
+      "gics_sector": "Consumer Staples",
+      "why": [
+        "top_10_consensus",
+        "appears_in_2_of_3_families"
+      ]
+    },
+    {
+      "rank": 5,
+      "ticker": "REGN",
+      "agreement_count": 2,
+      "signal_families": [
+        "short_volume",
+        "volume_breakout"
+      ],
+      "mean_family_rank": 4.5,
+      "mean_score": 0.926861167002012,
+      "gics_sector": "Health Care",
+      "why": [
+        "top_10_consensus",
+        "appears_in_2_of_3_families"
+      ]
+    },
+    {
+      "rank": 6,
+      "ticker": "BIIB",
+      "agreement_count": 2,
+      "signal_families": [
+        "short_volume",
+        "volume_breakout"
+      ],
+      "mean_family_rank": 9.5,
+      "mean_score": 0.8991951710261569,
+      "gics_sector": "Health Care",
+      "why": [
+        "top_10_consensus",
+        "appears_in_2_of_3_families"
+      ]
+    },
+    {
+      "rank": 7,
+      "ticker": "HST",
+      "agreement_count": 1,
+      "signal_families": [
+        "smooth_momentum"
+      ],
+      "mean_family_rank": 1.0,
+      "mean_score": 0.9361167002012072,
+      "gics_sector": "Real Estate",
+      "why": [
+        "top_10_consensus",
+        "appears_in_1_of_3_families"
+      ]
+    },
+    {
+      "rank": 8,
+      "ticker": "MRNA",
+      "agreement_count": 1,
+      "signal_families": [
+        "smooth_momentum"
+      ],
+      "mean_family_rank": 2.0,
+      "mean_score": 0.9356136820925554,
+      "gics_sector": "Health Care",
+      "why": [
+        "top_10_consensus",
+        "appears_in_1_of_3_families"
+      ]
+    },
+    {
+      "rank": 9,
+      "ticker": "VTRS",
+      "agreement_count": 1,
+      "signal_families": [
+        "smooth_momentum"
+      ],
+      "mean_family_rank": 3.0,
+      "mean_score": 0.9139839034205232,
+      "gics_sector": "Health Care",
+      "why": [
+        "top_10_consensus",
+        "appears_in_1_of_3_families"
+      ]
+    },
+    {
+      "rank": 10,
+      "ticker": "TRGP",
+      "agreement_count": 1,
+      "signal_families": [
+        "short_volume"
+      ],
+      "mean_family_rank": 4.0,
+      "mean_score": 0.9293762575452715,
+      "gics_sector": "Energy",
+      "why": [
+        "top_10_consensus",
+        "appears_in_1_of_3_families"
+      ]
+    }
+  ],
+  "experimental_signals": {
+    "classic_12_1": {
+      "status": "available",
+      "data_gate_passed": true,
+      "method": "top_cross_sectional_return_from_t_minus_252_through_t_minus_21",
+      "role": "prospective_simple_momentum_diagnostic_not_primary_evidence",
+      "formation_sessions": 252,
+      "skip_recent_sessions": 21,
+      "long_only_adaptation": "top ten current-universe 12-1 returns; equal-weight position cap",
+      "candidates": [
+        {
+          "ticker": "MRNA",
+          "signal_family": "classic_12_1",
+          "gics_sector": "Health Care",
+          "rank": 1,
+          "close": 253.33999633789062,
+          "return_12_1": 9.261318576302882,
+          "why": [
+            "eligible_current_constituent",
+            "price_and_liquidity_floor_passed",
+            "top_cross_sectional_12_1_return",
+            "simple_momentum_control_without_composite_confirmation"
+          ]
+        },
+        {
+          "ticker": "SNDK",
+          "signal_family": "classic_12_1",
+          "gics_sector": "Information Technology",
+          "rank": 2,
+          "close": 102.45999908447266,
+          "return_12_1": 4.336968815488448,
+          "why": [
+            "eligible_current_constituent",
+            "price_and_liquidity_floor_passed",
+            "top_cross_sectional_12_1_return",
+            "simple_momentum_control_without_composite_confirmation"
+          ]
+        },
+        {
+          "ticker": "MU",
+          "signal_family": "classic_12_1",
+          "gics_sector": "Information Technology",
+          "rank": 3,
+          "close": 727.0800170898438,
+          "return_12_1": 2.399953589721526,
+          "why": [
+            "eligible_current_constituent",
+            "price_and_liquidity_floor_passed",
+            "top_cross_sectional_12_1_return",
+            "simple_momentum_control_without_composite_confirmation"
+          ]
+        },
+        {
+          "ticker": "DELL",
+          "signal_family": "classic_12_1",
+          "gics_sector": "Information Technology",
+          "rank": 4,
+          "close": 355.1700134277344,
+          "return_12_1": 1.8158841216133181,
+          "why": [
+            "eligible_current_constituent",
+            "price_and_liquidity_floor_passed",
+            "top_cross_sectional_12_1_return",
+            "simple_momentum_control_without_composite_confirmation"
+          ]
+        },
+        {
+          "ticker": "HPE",
+          "signal_family": "classic_12_1",
+          "gics_sector": "Information Technology",
+          "rank": 5,
+          "close": 46.220001220703125,
+          "return_12_1": 1.290800123099082,
+          "why": [
+            "eligible_current_constituent",
+            "price_and_liquidity_floor_passed",
+            "top_cross_sectional_12_1_return",
+            "simple_momentum_control_without_composite_confirmation"
+          ]
+        },
+        {
+          "ticker": "AMD",
+          "signal_family": "classic_12_1",
+          "gics_sector": "Information Technology",
+          "rank": 6,
+          "close": 451.1400146484375,
+          "return_12_1": 1.2462315490321116,
+          "why": [
+            "eligible_current_constituent",
+            "price_and_liquidity_floor_passed",
+            "top_cross_sectional_12_1_return",
+            "simple_momentum_control_without_composite_confirmation"
+          ]
+        },
+        {
+          "ticker": "OKTA",
+          "signal_family": "classic_12_1",
+          "gics_sector": "Information Technology",
+          "rank": 7,
+          "close": 228.41000366210938,
+          "return_12_1": 1.2127636223666922,
+          "why": [
+            "eligible_current_constituent",
+            "price_and_liquidity_floor_passed",
+            "top_cross_sectional_12_1_return",
+            "simple_momentum_control_without_composite_confirmation"
+          ]
+        },
+        {
+          "ticker": "STX",
+          "signal_family": "classic_12_1",
+          "gics_sector": "Information Technology",
+          "rank": 8,
+          "close": 543.1199951171875,
+          "return_12_1": 1.1662480632372039,
+          "why": [
+            "eligible_current_constituent",
+            "price_and_liquidity_floor_passed",
+            "top_cross_sectional_12_1_return",
+            "simple_momentum_control_without_composite_confirmation"
+          ]
+        },
+        {
+          "ticker": "MPC",
+          "signal_family": "classic_12_1",
+          "gics_sector": "Energy",
+          "rank": 9,
+          "close": 376.2099914550781,
+          "return_12_1": 1.0970216270942132,
+          "why": [
+            "eligible_current_constituent",
+            "price_and_liquidity_floor_passed",
+            "top_cross_sectional_12_1_return",
+            "simple_momentum_control_without_composite_confirmation"
+          ]
+        },
+        {
+          "ticker": "VLO",
+          "signal_family": "classic_12_1",
+          "gics_sector": "Energy",
+          "rank": 10,
+          "close": 356.3800048828125,
+          "return_12_1": 1.0940301303290432,
+          "why": [
+            "eligible_current_constituent",
+            "price_and_liquidity_floor_passed",
+            "top_cross_sectional_12_1_return",
+            "simple_momentum_control_without_composite_confirmation"
+          ]
+        }
+      ]
+    },
+    "share_turnover_skip3": {
+      "status": "available",
+      "data_gate_passed": true,
+      "method": "independent_top_quintiles_of_return_and_share_turnover_over_t_minus_20_through_t_minus_3",
+      "role": "prospective_yahoo_only_diagnostic_not_primary_evidence",
+      "long_only_adaptation": "top ten by combined percentile inside independent top return and share-turnover quintiles; equal-weight position cap",
+      "lookback_sessions": 21,
+      "skip_recent_sessions": 3,
+      "measurement_sessions": 18,
+      "quantile_threshold": 0.8,
+      "candidate_count_before_top_n": 27,
+      "candidates": [
+        {
+          "ticker": "COHR",
+          "signal_family": "share_turnover_skip3",
+          "gics_sector": "Information Technology",
+          "rank": 1,
+          "selection_rank": 1,
+          "score": 0.9949799196787148,
+          "close": 244.3000030517578,
+          "formation_return_t20_t3": 0.3627556017331619,
+          "share_turnover_t20_t3": 1.0059333818914058,
+          "shares_outstanding_at_capture": 196958669,
+          "return_percentile": 0.9979919678714859,
+          "share_turnover_percentile": 0.9919678714859438,
+          "why": [
+            "eligible_current_constituent",
+            "price_and_liquidity_floor_passed",
+            "independent_top_prior_return_quintile",
+            "independent_top_share_turnover_quintile",
+            "latest_three_sessions_excluded_from_formation",
+            "shares_usable_only_from_snapshot_capture_forward"
+          ]
+        },
+        {
+          "ticker": "BE",
+          "signal_family": "share_turnover_skip3",
+          "gics_sector": "Industrials",
+          "rank": 2,
+          "selection_rank": 2,
+          "score": 0.9909638554216867,
+          "close": 215.50999450683594,
+          "formation_return_t20_t3": 0.13383237595342679,
+          "share_turnover_t20_t3": 1.2131915608376445,
+          "shares_outstanding_at_capture": 295656689,
+          "return_percentile": 0.9859437751004017,
+          "share_turnover_percentile": 0.9959839357429718,
+          "why": [
+            "eligible_current_constituent",
+            "price_and_liquidity_floor_passed",
+            "independent_top_prior_return_quintile",
+            "independent_top_share_turnover_quintile",
+            "latest_three_sessions_excluded_from_formation",
+            "shares_usable_only_from_snapshot_capture_forward"
+          ]
+        },
+        {
+          "ticker": "CHTR",
+          "signal_family": "share_turnover_skip3",
+          "gics_sector": "Communication Services",
+          "rank": 3,
+          "selection_rank": 3,
+          "score": 0.9859437751004017,
+          "close": 150.2899932861328,
+          "formation_return_t20_t3": 0.22128898636466987,
+          "share_turnover_t20_t3": 0.578964230598363,
+          "shares_outstanding_at_capture": 114454221,
+          "return_percentile": 0.9959839357429718,
+          "share_turnover_percentile": 0.9759036144578314,
+          "why": [
+            "eligible_current_constituent",
+            "price_and_liquidity_floor_passed",
+            "independent_top_prior_return_quintile",
+            "independent_top_share_turnover_quintile",
+            "latest_three_sessions_excluded_from_formation",
+            "shares_usable_only_from_snapshot_capture_forward"
+          ]
+        },
+        {
+          "ticker": "TTWO",
+          "signal_family": "share_turnover_skip3",
+          "gics_sector": "Communication Services",
+          "rank": 4,
+          "selection_rank": 4,
+          "score": 0.9839357429718876,
+          "close": 232.3800048828125,
+          "formation_return_t20_t3": 0.15260893161447342,
+          "share_turnover_t20_t3": 0.5854749097992341,
+          "shares_outstanding_at_capture": 187213488,
+          "return_percentile": 0.9899598393574297,
+          "share_turnover_percentile": 0.9779116465863453,
+          "why": [
+            "eligible_current_constituent",
+            "price_and_liquidity_floor_passed",
+            "independent_top_prior_return_quintile",
+            "independent_top_share_turnover_quintile",
+            "latest_three_sessions_excluded_from_formation",
+            "shares_usable_only_from_snapshot_capture_forward"
+          ]
+        },
+        {
+          "ticker": "AKAM",
+          "signal_family": "share_turnover_skip3",
+          "gics_sector": "Information Technology",
+          "rank": 5,
+          "selection_rank": 4,
+          "score": 0.9839357429718876,
+          "close": 108.81999969482422,
+          "formation_return_t20_t3": 0.12300709481305061,
+          "share_turnover_t20_t3": 0.9770526663554722,
+          "shares_outstanding_at_capture": 144229175,
+          "return_percentile": 0.9779116465863453,
+          "share_turnover_percentile": 0.9899598393574297,
+          "why": [
+            "eligible_current_constituent",
+            "price_and_liquidity_floor_passed",
+            "independent_top_prior_return_quintile",
+            "independent_top_share_turnover_quintile",
+            "latest_three_sessions_excluded_from_formation",
+            "shares_usable_only_from_snapshot_capture_forward"
+          ]
+        },
+        {
+          "ticker": "MPWR",
+          "signal_family": "share_turnover_skip3",
+          "gics_sector": "Information Technology",
+          "rank": 6,
+          "selection_rank": 6,
+          "score": 0.9658634538152611,
+          "close": 1339.739990234375,
+          "formation_return_t20_t3": 0.13059446602561064,
+          "share_turnover_t20_t3": 0.4137979822834646,
+          "shares_outstanding_at_capture": 48768000,
+          "return_percentile": 0.9839357429718876,
+          "share_turnover_percentile": 0.9477911646586346,
+          "why": [
+            "eligible_current_constituent",
+            "price_and_liquidity_floor_passed",
+            "independent_top_prior_return_quintile",
+            "independent_top_share_turnover_quintile",
+            "latest_three_sessions_excluded_from_formation",
+            "shares_usable_only_from_snapshot_capture_forward"
+          ]
+        },
+        {
+          "ticker": "CLX",
+          "signal_family": "share_turnover_skip3",
+          "gics_sector": "Consumer Staples",
+          "rank": 7,
+          "selection_rank": 6,
+          "score": 0.9658634538152611,
+          "close": 112.70999908447266,
+          "formation_return_t20_t3": 0.09832593424687053,
+          "share_turnover_t20_t3": 0.5001560248145985,
+          "shares_outstanding_at_capture": 121147396,
+          "return_percentile": 0.9678714859437751,
+          "share_turnover_percentile": 0.963855421686747,
+          "why": [
+            "eligible_current_constituent",
+            "price_and_liquidity_floor_passed",
+            "independent_top_prior_return_quintile",
+            "independent_top_share_turnover_quintile",
+            "latest_three_sessions_excluded_from_formation",
+            "shares_usable_only_from_snapshot_capture_forward"
+          ]
+        },
+        {
+          "ticker": "GNRC",
+          "signal_family": "share_turnover_skip3",
+          "gics_sector": "Industrials",
+          "rank": 8,
+          "selection_rank": 8,
+          "score": 0.963855421686747,
+          "close": 227.55999755859375,
+          "formation_return_t20_t3": 0.21772651789159836,
+          "share_turnover_t20_t3": 0.39484661728863196,
+          "shares_outstanding_at_capture": 58988982,
+          "return_percentile": 0.9919678714859438,
+          "share_turnover_percentile": 0.9357429718875502,
+          "why": [
+            "eligible_current_constituent",
+            "price_and_liquidity_floor_passed",
+            "independent_top_prior_return_quintile",
+            "independent_top_share_turnover_quintile",
+            "latest_three_sessions_excluded_from_formation",
+            "shares_usable_only_from_snapshot_capture_forward"
+          ]
+        },
+        {
+          "ticker": "APP",
+          "signal_family": "share_turnover_skip3",
+          "gics_sector": "Communication Services",
+          "rank": 9,
+          "selection_rank": 9,
+          "score": 0.9538152610441767,
+          "close": 387.489990234375,
+          "formation_return_t20_t3": 0.5743146543669504,
+          "share_turnover_t20_t3": 0.3230210430776377,
+          "shares_outstanding_at_capture": 331322068,
+          "return_percentile": 1.0,
+          "share_turnover_percentile": 0.9076305220883534,
+          "why": [
+            "eligible_current_constituent",
+            "price_and_liquidity_floor_passed",
+            "independent_top_prior_return_quintile",
+            "independent_top_share_turnover_quintile",
+            "latest_three_sessions_excluded_from_formation",
+            "shares_usable_only_from_snapshot_capture_forward"
+          ]
+        },
+        {
+          "ticker": "NRG",
+          "signal_family": "share_turnover_skip3",
+          "gics_sector": "Utilities",
+          "rank": 10,
+          "selection_rank": 10,
+          "score": 0.9528112449799198,
+          "close": 99.38999938964844,
+          "formation_return_t20_t3": 0.2195795649164789,
+          "share_turnover_t20_t3": 0.33063268636397225,
+          "shares_outstanding_at_capture": 210021280,
+          "return_percentile": 0.9939759036144579,
+          "share_turnover_percentile": 0.9116465863453815,
+          "why": [
+            "eligible_current_constituent",
+            "price_and_liquidity_floor_passed",
+            "independent_top_prior_return_quintile",
+            "independent_top_share_turnover_quintile",
+            "latest_three_sessions_excluded_from_formation",
+            "shares_usable_only_from_snapshot_capture_forward"
+          ]
+        }
+      ],
+      "data_gate_validation": {
+        "status": "passed",
+        "requested_tickers": 503,
+        "usable_tickers": 501,
+        "coverage_fraction": 0.9960238568588469,
+        "minimum_coverage_fraction": 0.99,
+        "maximum_observation_age_calendar_days": 130,
+        "oldest_provider_observation_date": "2026-04-23",
+        "newest_provider_observation_date": "2026-12-05",
+        "missing_tickers": [],
+        "fetch_error_tickers": [],
+        "collection_timeout_tickers": [],
+        "invalid_tickers": [],
+        "stale_tickers": [
+          "BF.B",
+          "ERIE"
+        ],
+        "future_observation_tickers": [],
+        "inconsistent_source_tickers": [],
+        "duplicate_tickers": [],
+        "unexpected_tickers": [],
+        "absent_roster_tickers": [],
+        "source_observations_received": 15939,
+        "discarded_historical_observations": 15436
+      }
+    }
+  },
+  "validation_symbol_limit": 23,
+  "validation_symbols": [
+    "BIIB",
+    "COST",
+    "DD",
+    "DIS",
+    "MSI",
+    "OKTA",
+    "TGT",
+    "UPS",
+    "VRSN",
+    "VTRS",
+    "PANW",
+    "REGN",
+    "HST",
+    "MRNA",
+    "TRGP",
+    "SPY"
+  ],
+  "primary_latest_close": {
+    "BIIB": 301.5400085449219,
+    "COST": 1105.0400390625,
+    "DD": 160.72000122070312,
+    "DIS": 130.02999877929688,
+    "MSI": 566.969970703125,
+    "OKTA": 228.41000366210938,
+    "TGT": 176.83999633789062,
+    "UPS": 119.0999984741211,
+    "VRSN": 337.4200134277344,
+    "VTRS": 20.459999084472656,
+    "PANW": 466.6099853515625,
+    "REGN": 1018.8400268554688,
+    "HST": 25.799999237060547,
+    "MRNA": 253.33999633789062,
+    "TRGP": 312.0899963378906,
+    "SPY": 728.0800170898438
+  },
+  "inputs": {
+    "universe_manifest": "sp500-current-20261205T155033534841Z-e231ef65dc57.manifest.json",
+    "universe_manifest_sha256": "8450ae91934b9f95145d919410c32c264491d1f7fe96ccb8a4dc1e3c8199e898",
+    "universe_tabular_sha256": "e231ef65dc57e83e45ffd92604646802b5e38551845c3a987a43a4d273ee7602",
+    "price_manifest": "adjusted-daily-20261205T155033534841Z-1aa92ffc31f0.manifest.json",
+    "price_manifest_sha256": "29a9d8e2497cd2762b0bdb72264ff9f91fc919fa7a50e2c63f48d350e12869a7",
+    "price_tabular_sha256": "1aa92ffc31f0ca6fb1b892196777af99d8dd64087b33af4d5882b0df01580954",
+    "feature_tabular_sha256": "917186f33e255fc7ae53d4cc50b32d4084b315c087c6396e4f100907db107d47",
+    "share_manifest": "shares-outstanding-20261205T155127763166Z-c8f1b122b144.manifest.json",
+    "share_manifest_sha256": "9c9b93ab5d5734b37fa730b911e961698802c090297fee08e3aa821a76f68635",
+    "share_tabular_sha256": "c8f1b122b144894e380253962972fe363d4da298f5f3f1e8ca54eff655676b52",
+    "share_data_role": "captured_now_for_future_use_only_not_historical_backfill",
+    "share_turnover_feature_tabular_sha256": "d660539681539d2e45f8662bde8059fcb3bf054c07c2a24d17c95399e8300ce5",
+    "stock_policy_sha256": "99e41e82ba26674fb37845feb69f969b7574aa8feb0c4256dc3490d8e18bbe5c",
+    "implementation_sha256": "4da8ac9aaefa12b6b26b837fc7815eae647587eeed4f888f63220019b4023f1b"
+  },
+  "record_sha256": "40008f3e35b88512405b8583ffe5d5ac7978bf03dedad6712d1fa670a5f92e95"
+}
