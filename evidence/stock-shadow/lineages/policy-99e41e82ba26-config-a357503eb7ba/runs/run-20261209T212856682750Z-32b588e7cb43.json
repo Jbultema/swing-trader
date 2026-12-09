@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "record_type": "stock_shadow_automation_run",
+  "recorded_at_utc": "2026-12-09T21:28:56.682750+00:00",
+  "status": "state_recorded",
+  "lineage_id": "policy-99e41e82ba26-config-a357503eb7ba",
+  "session": "2026-12-09",
+  "state": "state-20261209-20261209T212856682750Z-0cfb452e3fb1.json",
+  "state_record_sha256": "0cfb452e3fb109b08c008e6381f527ec28545661fe8ec80b5fc2987f8ff38951",
+  "evaluation": "evaluation-20261209T212856682750Z-f4521180fb83.json",
+  "evaluation_file_sha256": "bab614e4d7de8b3b761466454fad26d0f9d258d736a5e2f23e97a77999d8c988",
+  "candidate": "candidates-20261209T212856682750Z-97e01880d8e9.json",
+  "candidate_record_sha256": "97e01880d8e97a1333b7f41c8fd5c30b682176736b6493f18b4f611e5733344e",
+  "share_manifest": "shares-outstanding-20261209T212856682750Z-b283af3bc445.manifest.json",
+  "share_manifest_file_sha256": "f50734f200b38075714c6186713e237f8875e7de203c10557fc43e64323d892d",
+  "share_status": "passed_experimental_signal",
+  "alpha_status": "key_not_configured",
+  "earnings_status": "key_not_configured",
+  "finra_status": "failed_nonblocking_experimental",
+  "finra_activity": null,
+  "finra_activity_file_sha256": null,
+  "sec_status": "failed_nonblocking_experimental",
+  "sec_events": null,
+  "sec_events_file_sha256": null,
+  "diagnostics": [
+    {
+      "step": "finra_activity",
+      "error": "FINRA daily file is unavailable for 2026-12-09: 403 Client Error: Forbidden for url: https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261209.txt"
+    },
+    {
+      "step": "sec_filing_events",
+      "error": "SEC submissions are unavailable for CIK 0000027419: 403 Client Error: Forbidden for url: https://data.sec.gov/submissions/CIK0000027419.json"
+    }
+  ],
+  "gap_recovery_states": [
+    "state-20261208-20261209T212822238123Z-726690e63059.json"
+  ],
+  "gap_recovery_sessions": [
+    "2026-12-08"
+  ],
+  "gap_recovery_policy": "observed_valuation_only_prior_frozen_target_then_fail_closed_cash",
+  "data_cost_policy": "no_paid_sources",
+  "action_authorized": false,
+  "record_sha256": "32b588e7cb43ae6dc84e182c57803f819e4040875d0839ec875948d1bde23449"
+}
