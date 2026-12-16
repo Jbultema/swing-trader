@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "record_type": "stock_shadow_automation_run",
+  "recorded_at_utc": "2026-12-16T17:28:21.156479+00:00",
+  "status": "state_recorded",
+  "lineage_id": "policy-99e41e82ba26-config-a357503eb7ba",
+  "session": "2026-12-15",
+  "state": "state-20261215-20261216T172821156479Z-bd37540ce7e0.json",
+  "state_record_sha256": "bd37540ce7e04b95ae05c2ce2fb701c1151e22d7dee3f855395621419263de29",
+  "evaluation": "evaluation-20261216T172821156479Z-56ed92d9d8d9.json",
+  "evaluation_file_sha256": "a9fe4db17c6d33dbb4bab792eb92c9096044c81467b60859825a68bc5eefee54",
+  "candidate": "candidates-20261216T172821156479Z-6ff5924ed293.json",
+  "candidate_record_sha256": "6ff5924ed293132de093bb74df0e310245872536b3a2591afa46f41cb63d4d7e",
+  "share_manifest": "shares-outstanding-20261216T172821156479Z-9c339ba4937a.manifest.json",
+  "share_manifest_file_sha256": "c0102f291310b6c13242f1a66d1e1571095959c6d211e4c7d490d0276502ca04",
+  "share_status": "passed_experimental_signal",
+  "alpha_status": "key_not_configured",
+  "earnings_status": "key_not_configured",
+  "finra_status": "passed_experimental_context_only",
+  "finra_activity": "finra-activity-20261215-20261216T172821156479Z-547a0c490b75.manifest.json",
+  "finra_activity_file_sha256": "55ae5ecfe65f019b6fe9fce453f8007e672173af1af3b8772f507d45fa13070a",
+  "sec_status": "failed_nonblocking_experimental",
+  "sec_events": null,
+  "sec_events_file_sha256": null,
+  "diagnostics": [
+    {
+      "step": "sec_filing_events",
+      "error": "SEC submissions are unavailable for CIK 0000046080: 403 Client Error: Forbidden for url: https://data.sec.gov/submissions/CIK0000046080.json"
+    }
+  ],
+  "gap_recovery_states": [
+    "state-20261214-20261216T172727417712Z-97371fd2420c.json"
+  ],
+  "gap_recovery_sessions": [
+    "2026-12-14"
+  ],
+  "gap_recovery_policy": "observed_valuation_only_prior_frozen_target_then_fail_closed_cash",
+  "data_cost_policy": "no_paid_sources",
+  "action_authorized": false,
+  "record_sha256": "88397ce67b7f4eb10f10873f81e3be707f22e4a92d4c9818194b52a6b6e9b80e"
+}
