@@ -1,0 +1,3610 @@
+{
+  "schema_version": 6,
+  "record_type": "prospective_stock_shadow_evaluation",
+  "research_status": "prospective_paper_only_not_trading_authority",
+  "data_cost_policy": "no_paid_sources",
+  "action_authorized": false,
+  "lineage_id": "policy-99e41e82ba26-config-a357503eb7ba",
+  "stock_policy_sha256": "99e41e82ba26674fb37845feb69f969b7574aa8feb0c4256dc3490d8e18bbe5c",
+  "state_package_implementation_sha256": [
+    "4da8ac9aaefa12b6b26b837fc7815eae647587eeed4f888f63220019b4023f1b"
+  ],
+  "evaluation_implementation_sha256": "cff3d4c92f6f5df799fdecb7c1fa2265dd693d255a22c56103fe3a93540d74cd",
+  "evaluation_package_implementation_sha256": "4da8ac9aaefa12b6b26b837fc7815eae647587eeed4f888f63220019b4023f1b",
+  "states_seen": 19,
+  "state_record_sha256": [
+    "b7e84ee98cfa4a15dac8f76ec58e2aeb5b82a7d636ab5cc7ff3f41cc5dd3541b",
+    "57ad9fcff44c492465093a040e6978417f724375a2f30c3d528f500fa8aae29c",
+    "e39eb11e2b1234ef2d9eb1e3e3fe61c7d6c3ea8ed9ed103b6a9610a0f3551ea8",
+    "da428c307f414704db9e3292122f4f0ecf8ff41dfbae5cad3db50ffa13fe5607",
+    "9e3f72f00512dfcb7def46313ffb0ce593948c67c02e954cf9bc13067c88db8d",
+    "73099856385d281f480eba8b71c2545246cc059fab091b9532fbebd6d7b1184a",
+    "4c9c7d89191ed9d50f40747e267d3dd6e959f39f880065d017f8519dba06052f",
+    "5deaa3e759c9ca145a8ae4343f7d8d01f974904a97eea08e8ec683e5283b5d3f",
+    "f9b3918aabc01fab2d6cb3ab9d786e7c1bf468547f70a093a2d11b3d9e337085",
+    "726690e63059c6cc352c761d7b0cb2a6bca033794f848bb1a608fda6faf6f13f",
+    "0cfb452e3fb109b08c008e6381f527ec28545661fe8ec80b5fc2987f8ff38951",
+    "99499ee5324acdf403e567df5c371de807f8a3285058b1398b2e6b5e612836d0",
+    "88946d5b2d57b387c754e5c562debb49109eea88eb2b5ef2b874ee712ac244d2",
+    "97371fd2420cda17466c5f704903e525cc19c3cc2e30325d0b4740d02b7139d0",
+    "bd37540ce7e04b95ae05c2ce2fb701c1151e22d7dee3f855395621419263de29",
+    "e3206c5c8400cc634b277b4009191fb7a7ac08f06b01d43250ae8e816a1054ed",
+    "25cb686f2c1e3cdd9dc29cd2f3fa2948a5c8d7106aa3a81269be90b768343f25",
+    "e06884149ff7a63668cca151eba541fbe41d8909e18c05acc5a7cf5e4b1447ed",
+    "597867a7fb405c8fbf58a44e12456dc307a2bd6176c29363fbc015cc1f5ed707"
+  ],
+  "first_session": "2026-11-24",
+  "last_session": "2026-12-21",
+  "method": "self-financing fractional-share paper accounts; prior-close decision executes at next adjusted open; survivors are not resized; 50bp round-trip cost is split evenly across entry and exit; eligibility belongs to the prior decision gate",
+  "transitions": [
+    {
+      "from_close": "2026-11-24",
+      "to_close": "2026-11-25",
+      "decision_gate_from_prior_close_passed": false,
+      "current_valuation_complete": true,
+      "eligible": false,
+      "primary_net_return": -0.00017160452530196046,
+      "market_guard_net_return": 0.0,
+      "diagnostic_arm_net_returns": {
+        "consensus_breadth_guard": 0.0,
+        "classic_12_1_hold21": 0.01934316727320362,
+        "consensus_band_3x": -0.00017160452530196046,
+        "consensus_no_rank_exit": -0.00017160452530196046,
+        "share_turnover_hold5": 0.035681975701211455,
+        "share_turnover_hold10": 0.035681975701211455,
+        "share_turnover_hold21": 0.035681975701211455,
+        "short_volume_hold5": 0.0001765035023253425,
+        "short_volume_hold10": 0.0001765035023253425,
+        "short_volume_hold21": 0.0001765035023253425
+      },
+      "diagnostic_arm_data_gate_eligible": {
+        "consensus_breadth_guard": true,
+        "classic_12_1_hold21": true,
+        "consensus_band_3x": true,
+        "consensus_no_rank_exit": true,
+        "share_turnover_hold5": true,
+        "share_turnover_hold10": true,
+        "share_turnover_hold21": true,
+        "short_volume_hold5": true,
+        "short_volume_hold10": true,
+        "short_volume_hold21": true
+      },
+      "spy_buy_hold_return": 0.016656311107399402,
+      "return_attribution": {
+        "arms": {
+          "consensus": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.00175,
+            "intraday_return_after_open_cost": 0.001581162509088907,
+            "net_return": -0.00017160452530196046,
+            "linked_net_return": -0.0001716045253020715,
+            "reconciliation_error": -1.1102230246251565e-16
+          },
+          "consensus_market_guard": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": 0.0,
+            "linked_net_return": 0.0,
+            "reconciliation_error": 0.0
+          },
+          "consensus_breadth_guard": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": 0.0,
+            "linked_net_return": 0.0,
+            "reconciliation_error": 0.0
+          },
+          "classic_12_1_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.001,
+            "intraday_return_after_open_cost": 0.020363530804007546,
+            "net_return": 0.01934316727320362,
+            "linked_net_return": 0.01934316727320362,
+            "reconciliation_error": 0.0
+          },
+          "consensus_band_3x": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.00175,
+            "intraday_return_after_open_cost": 0.001581162509088907,
+            "net_return": -0.00017160452530196046,
+            "linked_net_return": -0.0001716045253020715,
+            "reconciliation_error": -1.1102230246251565e-16
+          },
+          "consensus_no_rank_exit": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.00175,
+            "intraday_return_after_open_cost": 0.001581162509088907,
+            "net_return": -0.00017160452530196046,
+            "linked_net_return": -0.0001716045253020715,
+            "reconciliation_error": -1.1102230246251565e-16
+          },
+          "share_turnover_hold5": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0022500000000000003,
+            "intraday_return_after_open_cost": 0.03801751511020934,
+            "net_return": 0.035681975701211455,
+            "linked_net_return": 0.035681975701211455,
+            "reconciliation_error": 0.0
+          },
+          "share_turnover_hold10": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0022500000000000003,
+            "intraday_return_after_open_cost": 0.03801751511020934,
+            "net_return": 0.035681975701211455,
+            "linked_net_return": 0.035681975701211455,
+            "reconciliation_error": 0.0
+          },
+          "share_turnover_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0022500000000000003,
+            "intraday_return_after_open_cost": 0.03801751511020934,
+            "net_return": 0.035681975701211455,
+            "linked_net_return": 0.035681975701211455,
+            "reconciliation_error": 0.0
+          },
+          "short_volume_hold5": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.00175,
+            "intraday_return_after_open_cost": 0.001929880793714478,
+            "net_return": 0.0001765035023253425,
+            "linked_net_return": 0.0001765035023253425,
+            "reconciliation_error": 0.0
+          },
+          "short_volume_hold10": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.00175,
+            "intraday_return_after_open_cost": 0.001929880793714478,
+            "net_return": 0.0001765035023253425,
+            "linked_net_return": 0.0001765035023253425,
+            "reconciliation_error": 0.0
+          },
+          "short_volume_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.00175,
+            "intraday_return_after_open_cost": 0.001929880793714478,
+            "net_return": 0.0001765035023253425,
+            "linked_net_return": 0.0001765035023253425,
+            "reconciliation_error": 0.0
+          }
+        },
+        "spy_buy_hold": {
+          "status": "attributed",
+          "overnight_gross_return": 0.0,
+          "execution_cost_fraction_of_open_equity": 0.002493765586034913,
+          "intraday_return_after_open_cost": 0.019197951885167708,
+          "net_return": 0.016656311107399402,
+          "linked_net_return": 0.01665631110739918,
+          "reconciliation_error": -2.220446049250313e-16
+        }
+      },
+      "primary_net_excess_vs_spy": -0.016827915632701362,
+      "primary_exits_at_open": 0,
+      "prior_market_risk_on": false
+    },
+    {
+      "from_close": "2026-11-25",
+      "to_close": "2026-11-27",
+      "decision_gate_from_prior_close_passed": false,
+      "current_valuation_complete": true,
+      "eligible": false,
+      "primary_net_return": 0.0026138894598446427,
+      "market_guard_net_return": 0.0,
+      "diagnostic_arm_net_returns": {
+        "consensus_breadth_guard": 0.0,
+        "classic_12_1_hold21": 0.02208129838427464,
+        "consensus_band_3x": 0.0026138894598446427,
+        "consensus_no_rank_exit": 0.0026138894598446427,
+        "share_turnover_hold5": 0.011356767442140425,
+        "share_turnover_hold10": 0.011356767442140425,
+        "share_turnover_hold21": 0.011356767442140425,
+        "short_volume_hold5": 0.003646466819520411,
+        "short_volume_hold10": 0.003646466819520411,
+        "short_volume_hold21": 0.003646466819520411
+      },
+      "diagnostic_arm_data_gate_eligible": {
+        "consensus_breadth_guard": true,
+        "classic_12_1_hold21": true,
+        "consensus_band_3x": true,
+        "consensus_no_rank_exit": true,
+        "share_turnover_hold5": true,
+        "share_turnover_hold10": true,
+        "share_turnover_hold21": true,
+        "short_volume_hold5": true,
+        "short_volume_hold10": true,
+        "short_volume_hold21": true
+      },
+      "spy_buy_hold_return": 0.016213192297017676,
+      "return_attribution": {
+        "arms": {
+          "consensus": {
+            "status": "attributed",
+            "overnight_gross_return": -0.00046223695649993957,
+            "execution_cost_fraction_of_open_equity": 0.0007442372554453638,
+            "intraday_return_after_open_cost": 0.0038246326627768834,
+            "net_return": 0.0026138894598446427,
+            "linked_net_return": 0.0026138894598446427,
+            "reconciliation_error": 0.0
+          },
+          "consensus_market_guard": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": 0.0,
+            "linked_net_return": 0.0,
+            "reconciliation_error": 0.0
+          },
+          "consensus_breadth_guard": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": 0.0,
+            "linked_net_return": 0.0,
+            "reconciliation_error": 0.0
+          },
+          "classic_12_1_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": 0.018831604909150146,
+            "execution_cost_fraction_of_open_equity": 0.0015652082311809565,
+            "intraday_return_after_open_cost": 0.0047622898735810715,
+            "net_return": 0.02208129838427464,
+            "linked_net_return": 0.02208129838427486,
+            "reconciliation_error": 2.220446049250313e-16
+          },
+          "consensus_band_3x": {
+            "status": "attributed",
+            "overnight_gross_return": -0.00046223695649993957,
+            "execution_cost_fraction_of_open_equity": 0.0007442372554453638,
+            "intraday_return_after_open_cost": 0.0038246326627768834,
+            "net_return": 0.0026138894598446427,
+            "linked_net_return": 0.0026138894598446427,
+            "reconciliation_error": 0.0
+          },
+          "consensus_no_rank_exit": {
+            "status": "attributed",
+            "overnight_gross_return": -0.00046223695649993957,
+            "execution_cost_fraction_of_open_equity": 0.0007442372554453638,
+            "intraday_return_after_open_cost": 0.0038246326627768834,
+            "net_return": 0.0026138894598446427,
+            "linked_net_return": 0.0026138894598446427,
+            "reconciliation_error": 0.0
+          },
+          "share_turnover_hold5": {
+            "status": "attributed",
+            "overnight_gross_return": 0.011651479634002815,
+            "execution_cost_fraction_of_open_equity": 0.0032667619318958447,
+            "intraday_return_after_open_cost": 0.002985195949182229,
+            "net_return": 0.011356767442140425,
+            "linked_net_return": 0.011356767442140425,
+            "reconciliation_error": 0.0
+          },
+          "share_turnover_hold10": {
+            "status": "attributed",
+            "overnight_gross_return": 0.011651479634002815,
+            "execution_cost_fraction_of_open_equity": 0.0032667619318958447,
+            "intraday_return_after_open_cost": 0.002985195949182229,
+            "net_return": 0.011356767442140425,
+            "linked_net_return": 0.011356767442140425,
+            "reconciliation_error": 0.0
+          },
+          "share_turnover_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": 0.011651479634002815,
+            "execution_cost_fraction_of_open_equity": 0.0032667619318958447,
+            "intraday_return_after_open_cost": 0.002985195949182229,
+            "net_return": 0.011356767442140425,
+            "linked_net_return": 0.011356767442140425,
+            "reconciliation_error": 0.0
+          },
+          "short_volume_hold5": {
+            "status": "attributed",
+            "overnight_gross_return": -0.00017023695241036307,
+            "execution_cost_fraction_of_open_equity": 0.0007437609475679068,
+            "intraday_return_after_open_cost": 0.004564509478041101,
+            "net_return": 0.003646466819520411,
+            "linked_net_return": 0.003646466819520633,
+            "reconciliation_error": 2.220446049250313e-16
+          },
+          "short_volume_hold10": {
+            "status": "attributed",
+            "overnight_gross_return": -0.00017023695241036307,
+            "execution_cost_fraction_of_open_equity": 0.0007437609475679068,
+            "intraday_return_after_open_cost": 0.004564509478041101,
+            "net_return": 0.003646466819520411,
+            "linked_net_return": 0.003646466819520633,
+            "reconciliation_error": 2.220446049250313e-16
+          },
+          "short_volume_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": -0.00017023695241036307,
+            "execution_cost_fraction_of_open_equity": 0.0007437609475679068,
+            "intraday_return_after_open_cost": 0.004564509478041101,
+            "net_return": 0.003646466819520411,
+            "linked_net_return": 0.003646466819520633,
+            "reconciliation_error": 2.220446049250313e-16
+          }
+        },
+        "spy_buy_hold": {
+          "status": "attributed",
+          "overnight_gross_return": 0.012780763204292,
+          "execution_cost_fraction_of_open_equity": 0.0,
+          "intraday_return_after_open_cost": 0.0033891136338983774,
+          "net_return": 0.016213192297017676,
+          "linked_net_return": 0.016213192297017676,
+          "reconciliation_error": 0.0
+        }
+      },
+      "primary_net_excess_vs_spy": -0.013599302837173033,
+      "primary_exits_at_open": 0,
+      "prior_market_risk_on": false
+    },
+    {
+      "from_close": "2026-11-27",
+      "to_close": "2026-11-30",
+      "decision_gate_from_prior_close_passed": false,
+      "current_valuation_complete": true,
+      "eligible": false,
+      "primary_net_return": -0.008311081212093452,
+      "market_guard_net_return": 0.0,
+      "diagnostic_arm_net_returns": {
+        "consensus_breadth_guard": 0.0,
+        "classic_12_1_hold21": 0.01721215542425769,
+        "consensus_band_3x": -0.008311081212093452,
+        "consensus_no_rank_exit": -0.008311081212093452,
+        "share_turnover_hold5": -0.008192726636532144,
+        "share_turnover_hold10": -0.008192726636532144,
+        "share_turnover_hold21": -0.008192726636532144,
+        "short_volume_hold5": -0.012759537420095057,
+        "short_volume_hold10": -0.012759537420095057,
+        "short_volume_hold21": -0.012759537420095057
+      },
+      "diagnostic_arm_data_gate_eligible": {
+        "consensus_breadth_guard": true,
+        "classic_12_1_hold21": true,
+        "consensus_band_3x": true,
+        "consensus_no_rank_exit": true,
+        "share_turnover_hold5": true,
+        "share_turnover_hold10": true,
+        "share_turnover_hold21": true,
+        "short_volume_hold5": true,
+        "short_volume_hold10": true,
+        "short_volume_hold21": true
+      },
+      "spy_buy_hold_return": 0.006315871512080795,
+      "return_attribution": {
+        "arms": {
+          "consensus": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0014483949409733743,
+            "execution_cost_fraction_of_open_equity": 0.0005041573738742354,
+            "intraday_return_after_open_cost": -0.009245865018618238,
+            "net_return": -0.008311081212093452,
+            "linked_net_return": -0.008311081212093452,
+            "reconciliation_error": 0.0
+          },
+          "consensus_market_guard": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": 0.0,
+            "linked_net_return": 0.0,
+            "reconciliation_error": 0.0
+          },
+          "consensus_breadth_guard": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": 0.0,
+            "linked_net_return": 0.0,
+            "reconciliation_error": 0.0
+          },
+          "classic_12_1_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": 0.010289720117286016,
+            "execution_cost_fraction_of_open_equity": 0.001511998794418285,
+            "intraday_return_after_open_cost": 0.00837659505223698,
+            "net_return": 0.01721215542425769,
+            "linked_net_return": 0.01721215542425747,
+            "reconciliation_error": -2.220446049250313e-16
+          },
+          "consensus_band_3x": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0014483949409733743,
+            "execution_cost_fraction_of_open_equity": 0.0005041573738742354,
+            "intraday_return_after_open_cost": -0.009245865018618238,
+            "net_return": -0.008311081212093452,
+            "linked_net_return": -0.008311081212093452,
+            "reconciliation_error": 0.0
+          },
+          "consensus_no_rank_exit": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0014483949409733743,
+            "execution_cost_fraction_of_open_equity": 0.0005041573738742354,
+            "intraday_return_after_open_cost": -0.009245865018618238,
+            "net_return": -0.008311081212093452,
+            "linked_net_return": -0.008311081212093452,
+            "reconciliation_error": 0.0
+          },
+          "share_turnover_hold5": {
+            "status": "attributed",
+            "overnight_gross_return": -0.004077162475495388,
+            "execution_cost_fraction_of_open_equity": 0.0027486124669467297,
+            "intraday_return_after_open_cost": -0.0013876142257581714,
+            "net_return": -0.008192726636532144,
+            "linked_net_return": -0.008192726636532144,
+            "reconciliation_error": 0.0
+          },
+          "share_turnover_hold10": {
+            "status": "attributed",
+            "overnight_gross_return": -0.004077162475495388,
+            "execution_cost_fraction_of_open_equity": 0.0027486124669467297,
+            "intraday_return_after_open_cost": -0.0013876142257581714,
+            "net_return": -0.008192726636532144,
+            "linked_net_return": -0.008192726636532144,
+            "reconciliation_error": 0.0
+          },
+          "share_turnover_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": -0.004077162475495388,
+            "execution_cost_fraction_of_open_equity": 0.0027486124669467297,
+            "intraday_return_after_open_cost": -0.0013876142257581714,
+            "net_return": -0.008192726636532144,
+            "linked_net_return": -0.008192726636532144,
+            "reconciliation_error": 0.0
+          },
+          "short_volume_hold5": {
+            "status": "attributed",
+            "overnight_gross_return": -0.00030010299295624154,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": -0.01246317466315694,
+            "net_return": -0.012759537420095057,
+            "linked_net_return": -0.012759537420095057,
+            "reconciliation_error": 0.0
+          },
+          "short_volume_hold10": {
+            "status": "attributed",
+            "overnight_gross_return": -0.00030010299295624154,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": -0.01246317466315694,
+            "net_return": -0.012759537420095057,
+            "linked_net_return": -0.012759537420095057,
+            "reconciliation_error": 0.0
+          },
+          "short_volume_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": -0.00030010299295624154,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": -0.01246317466315694,
+            "net_return": -0.012759537420095057,
+            "linked_net_return": -0.012759537420095057,
+            "reconciliation_error": 0.0
+          }
+        },
+        "spy_buy_hold": {
+          "status": "attributed",
+          "overnight_gross_return": 0.0048193235532831835,
+          "execution_cost_fraction_of_open_equity": 0.0,
+          "intraday_return_after_open_cost": 0.0014893702019040944,
+          "net_return": 0.006315871512080795,
+          "linked_net_return": 0.006315871512080795,
+          "reconciliation_error": 0.0
+        }
+      },
+      "primary_net_excess_vs_spy": -0.014626952724174247,
+      "primary_exits_at_open": 1,
+      "prior_market_risk_on": false
+    },
+    {
+      "from_close": "2026-11-30",
+      "to_close": "2026-12-01",
+      "decision_gate_from_prior_close_passed": false,
+      "current_valuation_complete": true,
+      "eligible": false,
+      "primary_net_return": -0.003925063322251621,
+      "market_guard_net_return": 0.0,
+      "diagnostic_arm_net_returns": {
+        "consensus_breadth_guard": 0.0,
+        "classic_12_1_hold21": 0.005983494586339733,
+        "consensus_band_3x": -0.003925063322251621,
+        "consensus_no_rank_exit": -0.003925063322251621,
+        "share_turnover_hold5": -0.0033423604888571656,
+        "share_turnover_hold10": -0.0033423604888571656,
+        "share_turnover_hold21": -0.0033423604888571656,
+        "short_volume_hold5": -0.003924479766415079,
+        "short_volume_hold10": -0.003924479766415079,
+        "short_volume_hold21": -0.003924479766415079
+      },
+      "diagnostic_arm_data_gate_eligible": {
+        "consensus_breadth_guard": false,
+        "classic_12_1_hold21": false,
+        "consensus_band_3x": false,
+        "consensus_no_rank_exit": false,
+        "share_turnover_hold5": false,
+        "share_turnover_hold10": false,
+        "share_turnover_hold21": false,
+        "short_volume_hold5": false,
+        "short_volume_hold10": false,
+        "short_volume_hold21": false
+      },
+      "spy_buy_hold_return": 0.008363811910916175,
+      "return_attribution": {
+        "arms": {
+          "consensus": {
+            "status": "attributed",
+            "overnight_gross_return": -0.0014315677319810538,
+            "execution_cost_fraction_of_open_equity": 0.0024970703155586297,
+            "intraday_return_after_open_cost": -1.1102230246251565e-16,
+            "net_return": -0.003925063322251621,
+            "linked_net_return": -0.003925063322251621,
+            "reconciliation_error": 0.0
+          },
+          "consensus_market_guard": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": 0.0,
+            "linked_net_return": 0.0,
+            "reconciliation_error": 0.0
+          },
+          "consensus_breadth_guard": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": 0.0,
+            "linked_net_return": 0.0,
+            "reconciliation_error": 0.0
+          },
+          "classic_12_1_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": 0.00701979109429951,
+            "execution_cost_fraction_of_open_equity": 0.0010290726330550394,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": 0.005983494586339733,
+            "linked_net_return": 0.005983494586339511,
+            "reconciliation_error": -2.220446049250313e-16
+          },
+          "consensus_band_3x": {
+            "status": "attributed",
+            "overnight_gross_return": -0.0014315677319810538,
+            "execution_cost_fraction_of_open_equity": 0.0024970703155586297,
+            "intraday_return_after_open_cost": -1.1102230246251565e-16,
+            "net_return": -0.003925063322251621,
+            "linked_net_return": -0.003925063322251621,
+            "reconciliation_error": 0.0
+          },
+          "consensus_no_rank_exit": {
+            "status": "attributed",
+            "overnight_gross_return": -0.0014315677319810538,
+            "execution_cost_fraction_of_open_equity": 0.0024970703155586297,
+            "intraday_return_after_open_cost": -1.1102230246251565e-16,
+            "net_return": -0.003925063322251621,
+            "linked_net_return": -0.003925063322251621,
+            "reconciliation_error": 0.0
+          },
+          "share_turnover_hold5": {
+            "status": "attributed",
+            "overnight_gross_return": -0.0010861902296228632,
+            "execution_cost_fraction_of_open_equity": 0.0022586235540710104,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": -0.0033423604888571656,
+            "linked_net_return": -0.0033423604888570546,
+            "reconciliation_error": 1.1102230246251565e-16
+          },
+          "share_turnover_hold10": {
+            "status": "attributed",
+            "overnight_gross_return": -0.0010861902296228632,
+            "execution_cost_fraction_of_open_equity": 0.0022586235540710104,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": -0.0033423604888571656,
+            "linked_net_return": -0.0033423604888570546,
+            "reconciliation_error": 1.1102230246251565e-16
+          },
+          "share_turnover_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": -0.0010861902296228632,
+            "execution_cost_fraction_of_open_equity": 0.0022586235540710104,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": -0.0033423604888571656,
+            "linked_net_return": -0.0033423604888570546,
+            "reconciliation_error": 1.1102230246251565e-16
+          },
+          "short_volume_hold5": {
+            "status": "attributed",
+            "overnight_gross_return": -0.0014280498911427575,
+            "execution_cost_fraction_of_open_equity": 0.0025,
+            "intraday_return_after_open_cost": -2.220446049250313e-16,
+            "net_return": -0.003924479766415079,
+            "linked_net_return": -0.003924479766415079,
+            "reconciliation_error": 0.0
+          },
+          "short_volume_hold10": {
+            "status": "attributed",
+            "overnight_gross_return": -0.0014280498911427575,
+            "execution_cost_fraction_of_open_equity": 0.0025,
+            "intraday_return_after_open_cost": -2.220446049250313e-16,
+            "net_return": -0.003924479766415079,
+            "linked_net_return": -0.003924479766415079,
+            "reconciliation_error": 0.0
+          },
+          "short_volume_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": -0.0014280498911427575,
+            "execution_cost_fraction_of_open_equity": 0.0025,
+            "intraday_return_after_open_cost": -2.220446049250313e-16,
+            "net_return": -0.003924479766415079,
+            "linked_net_return": -0.003924479766415079,
+            "reconciliation_error": 0.0
+          }
+        },
+        "spy_buy_hold": {
+          "status": "attributed",
+          "overnight_gross_return": 0.003547504068274865,
+          "execution_cost_fraction_of_open_equity": 0.0,
+          "intraday_return_after_open_cost": 0.004799282368912916,
+          "net_return": 0.008363811910916175,
+          "linked_net_return": 0.008363811910916397,
+          "reconciliation_error": 2.220446049250313e-16
+        }
+      },
+      "primary_net_excess_vs_spy": -0.012288875233167795,
+      "primary_exits_at_open": 10,
+      "prior_market_risk_on": false
+    },
+    {
+      "from_close": "2026-12-01",
+      "to_close": "2026-12-02",
+      "decision_gate_from_prior_close_passed": false,
+      "current_valuation_complete": true,
+      "eligible": false,
+      "primary_net_return": 0.013116031531253736,
+      "market_guard_net_return": 0.013116031531253736,
+      "diagnostic_arm_net_returns": {
+        "consensus_breadth_guard": 0.0,
+        "classic_12_1_hold21": 0.012047417842905528,
+        "consensus_band_3x": 0.013116031531253736,
+        "consensus_no_rank_exit": 0.013116031531253736,
+        "share_turnover_hold5": -0.009948917313144623,
+        "share_turnover_hold10": -0.009948917313144623,
+        "share_turnover_hold21": -0.009948917313144623,
+        "short_volume_hold5": 0.003715660034185886,
+        "short_volume_hold10": 0.003715660034185886,
+        "short_volume_hold21": 0.003715660034185886
+      },
+      "diagnostic_arm_data_gate_eligible": {
+        "consensus_breadth_guard": true,
+        "classic_12_1_hold21": true,
+        "consensus_band_3x": true,
+        "consensus_no_rank_exit": true,
+        "share_turnover_hold5": true,
+        "share_turnover_hold10": true,
+        "share_turnover_hold21": true,
+        "short_volume_hold5": true,
+        "short_volume_hold10": true,
+        "short_volume_hold21": true
+      },
+      "spy_buy_hold_return": -0.00025709010830732293,
+      "return_attribution": {
+        "arms": {
+          "consensus": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0024937655860349122,
+            "intraday_return_after_open_cost": 0.015648821610081853,
+            "net_return": 0.013116031531253736,
+            "linked_net_return": 0.013116031531253736,
+            "reconciliation_error": 0.0
+          },
+          "consensus_market_guard": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0024937655860349135,
+            "intraday_return_after_open_cost": 0.015648821610081853,
+            "net_return": 0.013116031531253736,
+            "linked_net_return": 0.013116031531253736,
+            "reconciliation_error": 0.0
+          },
+          "consensus_breadth_guard": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": 0.0,
+            "linked_net_return": 0.0,
+            "reconciliation_error": 0.0
+          },
+          "classic_12_1_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0012500000000000002,
+            "intraday_return_after_open_cost": 0.013314060418428753,
+            "net_return": 0.012047417842905528,
+            "linked_net_return": 0.01204741784290575,
+            "reconciliation_error": 2.220446049250313e-16
+          },
+          "consensus_band_3x": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0024937655860349122,
+            "intraday_return_after_open_cost": 0.015648821610081853,
+            "net_return": 0.013116031531253736,
+            "linked_net_return": 0.013116031531253736,
+            "reconciliation_error": 0.0
+          },
+          "consensus_no_rank_exit": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0024937655860349122,
+            "intraday_return_after_open_cost": 0.015648821610081853,
+            "net_return": 0.013116031531253736,
+            "linked_net_return": 0.013116031531253736,
+            "reconciliation_error": 0.0
+          },
+          "share_turnover_hold5": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0022500000000000003,
+            "intraday_return_after_open_cost": -0.007716278940761434,
+            "net_return": -0.009948917313144623,
+            "linked_net_return": -0.009948917313144734,
+            "reconciliation_error": -1.1102230246251565e-16
+          },
+          "share_turnover_hold10": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0022500000000000003,
+            "intraday_return_after_open_cost": -0.007716278940761434,
+            "net_return": -0.009948917313144623,
+            "linked_net_return": -0.009948917313144734,
+            "reconciliation_error": -1.1102230246251565e-16
+          },
+          "share_turnover_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0022500000000000003,
+            "intraday_return_after_open_cost": -0.007716278940761434,
+            "net_return": -0.009948917313144623,
+            "linked_net_return": -0.009948917313144734,
+            "reconciliation_error": -1.1102230246251565e-16
+          },
+          "short_volume_hold5": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0024937655860349135,
+            "intraday_return_after_open_cost": 0.006224949184271189,
+            "net_return": 0.003715660034185886,
+            "linked_net_return": 0.003715660034185664,
+            "reconciliation_error": -2.220446049250313e-16
+          },
+          "short_volume_hold10": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0024937655860349135,
+            "intraday_return_after_open_cost": 0.006224949184271189,
+            "net_return": 0.003715660034185886,
+            "linked_net_return": 0.003715660034185664,
+            "reconciliation_error": -2.220446049250313e-16
+          },
+          "short_volume_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0024937655860349135,
+            "intraday_return_after_open_cost": 0.006224949184271189,
+            "net_return": 0.003715660034185886,
+            "linked_net_return": 0.003715660034185664,
+            "reconciliation_error": -2.220446049250313e-16
+          }
+        },
+        "spy_buy_hold": {
+          "status": "attributed",
+          "overnight_gross_return": -0.00148836425695964,
+          "execution_cost_fraction_of_open_equity": 0.0,
+          "intraday_return_after_open_cost": 0.0012331094647044516,
+          "net_return": -0.00025709010830732293,
+          "linked_net_return": -0.00025709010830732293,
+          "reconciliation_error": 0.0
+        }
+      },
+      "primary_net_excess_vs_spy": 0.013373121639561059,
+      "primary_exits_at_open": 0,
+      "prior_market_risk_on": true
+    },
+    {
+      "from_close": "2026-12-02",
+      "to_close": "2026-12-03",
+      "decision_gate_from_prior_close_passed": false,
+      "current_valuation_complete": true,
+      "eligible": false,
+      "primary_net_return": 0.010259813335954826,
+      "market_guard_net_return": 0.010259813335954604,
+      "diagnostic_arm_net_returns": {
+        "consensus_breadth_guard": 0.0,
+        "classic_12_1_hold21": 0.009902182694428996,
+        "consensus_band_3x": 0.010259813335954826,
+        "consensus_no_rank_exit": 0.010159270357558592,
+        "share_turnover_hold5": -0.010715859305038156,
+        "share_turnover_hold10": -0.010715859305038156,
+        "share_turnover_hold21": -0.010715859305038156,
+        "short_volume_hold5": -0.0005156906867020972,
+        "short_volume_hold10": -0.0005156906867020972,
+        "short_volume_hold21": -0.0005156906867020972
+      },
+      "diagnostic_arm_data_gate_eligible": {
+        "consensus_breadth_guard": true,
+        "classic_12_1_hold21": true,
+        "consensus_band_3x": true,
+        "consensus_no_rank_exit": true,
+        "share_turnover_hold5": true,
+        "share_turnover_hold10": true,
+        "share_turnover_hold21": true,
+        "short_volume_hold5": true,
+        "short_volume_hold10": true,
+        "short_volume_hold21": true
+      },
+      "spy_buy_hold_return": 0.00043310956143671753,
+      "return_attribution": {
+        "arms": {
+          "consensus": {
+            "status": "attributed",
+            "overnight_gross_return": 0.003884339836766948,
+            "execution_cost_fraction_of_open_equity": 0.0007490948399657937,
+            "intraday_return_after_open_cost": 0.007105222140257217,
+            "net_return": 0.010259813335954826,
+            "linked_net_return": 0.010259813335954826,
+            "reconciliation_error": 0.0
+          },
+          "consensus_market_guard": {
+            "status": "attributed",
+            "overnight_gross_return": 0.00388433983676717,
+            "execution_cost_fraction_of_open_equity": 0.0007490948399657937,
+            "intraday_return_after_open_cost": 0.007105222140256773,
+            "net_return": 0.010259813335954604,
+            "linked_net_return": 0.010259813335954604,
+            "reconciliation_error": 0.0
+          },
+          "consensus_breadth_guard": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": 0.0,
+            "linked_net_return": 0.0,
+            "reconciliation_error": 0.0
+          },
+          "classic_12_1_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": 0.00551174724771486,
+            "execution_cost_fraction_of_open_equity": 0.002019945555839341,
+            "intraday_return_after_open_cost": 0.006399240797563044,
+            "net_return": 0.009902182694428996,
+            "linked_net_return": 0.009902182694428996,
+            "reconciliation_error": 0.0
+          },
+          "consensus_band_3x": {
+            "status": "attributed",
+            "overnight_gross_return": 0.003884339836766948,
+            "execution_cost_fraction_of_open_equity": 0.0007490948399657937,
+            "intraday_return_after_open_cost": 0.007105222140257217,
+            "net_return": 0.010259813335954826,
+            "linked_net_return": 0.010259813335954826,
+            "reconciliation_error": 0.0
+          },
+          "consensus_no_rank_exit": {
+            "status": "attributed",
+            "overnight_gross_return": 0.003884339836766948,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": 0.006250650868616869,
+            "net_return": 0.010159270357558592,
+            "linked_net_return": 0.010159270357558592,
+            "reconciliation_error": 0.0
+          },
+          "share_turnover_hold5": {
+            "status": "attributed",
+            "overnight_gross_return": -0.011225392927685984,
+            "execution_cost_fraction_of_open_equity": 0.002750367074112418,
+            "intraday_return_after_open_cost": 0.0032746919517765427,
+            "net_return": -0.010715859305038156,
+            "linked_net_return": -0.010715859305038378,
+            "reconciliation_error": -2.220446049250313e-16
+          },
+          "share_turnover_hold10": {
+            "status": "attributed",
+            "overnight_gross_return": -0.011225392927685984,
+            "execution_cost_fraction_of_open_equity": 0.002750367074112418,
+            "intraday_return_after_open_cost": 0.0032746919517765427,
+            "net_return": -0.010715859305038156,
+            "linked_net_return": -0.010715859305038378,
+            "reconciliation_error": -2.220446049250313e-16
+          },
+          "share_turnover_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": -0.011225392927685984,
+            "execution_cost_fraction_of_open_equity": 0.002750367074112418,
+            "intraday_return_after_open_cost": 0.0032746919517765427,
+            "net_return": -0.010715859305038156,
+            "linked_net_return": -0.010715859305038378,
+            "reconciliation_error": -2.220446049250313e-16
+          },
+          "short_volume_hold5": {
+            "status": "attributed",
+            "overnight_gross_return": -0.005522725186614008,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": 0.005034840540576013,
+            "net_return": -0.0005156906867020972,
+            "linked_net_return": -0.0005156906867019861,
+            "reconciliation_error": 1.1102230246251565e-16
+          },
+          "short_volume_hold10": {
+            "status": "attributed",
+            "overnight_gross_return": -0.005522725186614008,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": 0.005034840540576013,
+            "net_return": -0.0005156906867020972,
+            "linked_net_return": -0.0005156906867019861,
+            "reconciliation_error": 1.1102230246251565e-16
+          },
+          "short_volume_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": -0.005522725186614008,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": 0.005034840540576013,
+            "net_return": -0.0005156906867020972,
+            "linked_net_return": -0.0005156906867019861,
+            "reconciliation_error": 1.1102230246251565e-16
+          }
+        },
+        "spy_buy_hold": {
+          "status": "attributed",
+          "overnight_gross_return": -0.007795806891456314,
+          "execution_cost_fraction_of_open_equity": 0.0,
+          "intraday_return_after_open_cost": 0.008293571535020527,
+          "net_return": 0.00043310956143671753,
+          "linked_net_return": 0.00043310956143671753,
+          "reconciliation_error": 0.0
+        }
+      },
+      "primary_net_excess_vs_spy": 0.009826703774518109,
+      "primary_exits_at_open": 2,
+      "prior_market_risk_on": true
+    },
+    {
+      "from_close": "2026-12-03",
+      "to_close": "2026-12-04",
+      "decision_gate_from_prior_close_passed": false,
+      "current_valuation_complete": true,
+      "eligible": false,
+      "primary_net_return": 0.003945012255316849,
+      "market_guard_net_return": 0.003945012255316849,
+      "diagnostic_arm_net_returns": {
+        "consensus_breadth_guard": 0.0,
+        "classic_12_1_hold21": -0.003400290794619676,
+        "consensus_band_3x": 0.003945012255316849,
+        "consensus_no_rank_exit": 0.005660018091309782,
+        "share_turnover_hold5": -0.016634276497751177,
+        "share_turnover_hold10": -0.016634276497751177,
+        "share_turnover_hold21": -0.016634276497751177,
+        "short_volume_hold5": 0.006800521573518292,
+        "short_volume_hold10": 0.006800521573518292,
+        "short_volume_hold21": 0.006800521573518292
+      },
+      "diagnostic_arm_data_gate_eligible": {
+        "consensus_breadth_guard": true,
+        "classic_12_1_hold21": true,
+        "consensus_band_3x": true,
+        "consensus_no_rank_exit": true,
+        "share_turnover_hold5": true,
+        "share_turnover_hold10": true,
+        "share_turnover_hold21": true,
+        "short_volume_hold5": true,
+        "short_volume_hold10": true,
+        "short_volume_hold21": true
+      },
+      "spy_buy_hold_return": -0.015016607180825314,
+      "return_attribution": {
+        "arms": {
+          "consensus": {
+            "status": "attributed",
+            "overnight_gross_return": 0.006346276078695867,
+            "execution_cost_fraction_of_open_equity": 0.00024350398492408207,
+            "intraday_return_after_open_cost": -0.002143138719654547,
+            "net_return": 0.003945012255316849,
+            "linked_net_return": 0.003945012255316627,
+            "reconciliation_error": -2.220446049250313e-16
+          },
+          "consensus_market_guard": {
+            "status": "attributed",
+            "overnight_gross_return": 0.006346276078696089,
+            "execution_cost_fraction_of_open_equity": 0.0002435039849240817,
+            "intraday_return_after_open_cost": -0.002143138719654547,
+            "net_return": 0.003945012255316849,
+            "linked_net_return": 0.003945012255316849,
+            "reconciliation_error": 0.0
+          },
+          "consensus_breadth_guard": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": 0.0,
+            "linked_net_return": 0.0,
+            "reconciliation_error": 0.0
+          },
+          "classic_12_1_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": -0.010637940489183095,
+            "execution_cost_fraction_of_open_equity": 0.0014930884225009397,
+            "intraday_return_after_open_cost": 0.00882173128964503,
+            "net_return": -0.003400290794619676,
+            "linked_net_return": -0.003400290794619787,
+            "reconciliation_error": -1.1102230246251565e-16
+          },
+          "consensus_band_3x": {
+            "status": "attributed",
+            "overnight_gross_return": 0.006346276078695867,
+            "execution_cost_fraction_of_open_equity": 0.00024350398492408207,
+            "intraday_return_after_open_cost": -0.002143138719654547,
+            "net_return": 0.003945012255316849,
+            "linked_net_return": 0.003945012255316627,
+            "reconciliation_error": -2.220446049250313e-16
+          },
+          "consensus_no_rank_exit": {
+            "status": "attributed",
+            "overnight_gross_return": 0.004201170166964641,
+            "execution_cost_fraction_of_open_equity": 0.0004842858270015475,
+            "intraday_return_after_open_cost": 0.0019379690546132977,
+            "net_return": 0.005660018091309782,
+            "linked_net_return": 0.005660018091309782,
+            "reconciliation_error": 0.0
+          },
+          "share_turnover_hold5": {
+            "status": "attributed",
+            "overnight_gross_return": -0.00958265186876206,
+            "execution_cost_fraction_of_open_equity": 0.0022344931244402174,
+            "intraday_return_after_open_cost": -0.004896299311790031,
+            "net_return": -0.016634276497751177,
+            "linked_net_return": -0.016634276497751288,
+            "reconciliation_error": -1.1102230246251565e-16
+          },
+          "share_turnover_hold10": {
+            "status": "attributed",
+            "overnight_gross_return": -0.00958265186876206,
+            "execution_cost_fraction_of_open_equity": 0.0022344931244402174,
+            "intraday_return_after_open_cost": -0.004896299311790031,
+            "net_return": -0.016634276497751177,
+            "linked_net_return": -0.016634276497751288,
+            "reconciliation_error": -1.1102230246251565e-16
+          },
+          "share_turnover_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": -0.00958265186876206,
+            "execution_cost_fraction_of_open_equity": 0.0022344931244402174,
+            "intraday_return_after_open_cost": -0.004896299311790031,
+            "net_return": -0.016634276497751177,
+            "linked_net_return": -0.016634276497751288,
+            "reconciliation_error": -1.1102230246251565e-16
+          },
+          "short_volume_hold5": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0065245155539823685,
+            "execution_cost_fraction_of_open_equity": 0.0009860882508144757,
+            "intraday_return_after_open_cost": 0.001261549136786444,
+            "net_return": 0.006800521573518292,
+            "linked_net_return": 0.006800521573518292,
+            "reconciliation_error": 0.0
+          },
+          "short_volume_hold10": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0065245155539823685,
+            "execution_cost_fraction_of_open_equity": 0.0009860882508144757,
+            "intraday_return_after_open_cost": 0.001261549136786444,
+            "net_return": 0.006800521573518292,
+            "linked_net_return": 0.006800521573518292,
+            "reconciliation_error": 0.0
+          },
+          "short_volume_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0065245155539823685,
+            "execution_cost_fraction_of_open_equity": 0.0009860882508144757,
+            "intraday_return_after_open_cost": 0.001261549136786444,
+            "net_return": 0.006800521573518292,
+            "linked_net_return": 0.006800521573518292,
+            "reconciliation_error": 0.0
+          }
+        },
+        "spy_buy_hold": {
+          "status": "attributed",
+          "overnight_gross_return": -0.006858961788001938,
+          "execution_cost_fraction_of_open_equity": 0.0,
+          "intraday_return_after_open_cost": -0.00821398480069857,
+          "net_return": -0.015016607180825314,
+          "linked_net_return": -0.015016607180825314,
+          "reconciliation_error": 0.0
+        }
+      },
+      "primary_net_excess_vs_spy": 0.018961619436142163,
+      "primary_exits_at_open": 0,
+      "prior_market_risk_on": true
+    },
+    {
+      "from_close": "2026-12-04",
+      "to_close": "2026-12-07",
+      "decision_gate_from_prior_close_passed": false,
+      "current_valuation_complete": true,
+      "eligible": false,
+      "primary_net_return": -0.01816790976407312,
+      "market_guard_net_return": 0.0025826533772475013,
+      "diagnostic_arm_net_returns": {
+        "consensus_breadth_guard": 0.0,
+        "classic_12_1_hold21": -0.03034830875999972,
+        "consensus_band_3x": -0.01875459039879024,
+        "consensus_no_rank_exit": -0.020720111924061202,
+        "share_turnover_hold5": -0.00942590095316198,
+        "share_turnover_hold10": -0.00942590095316198,
+        "share_turnover_hold21": -0.00942590095316198,
+        "short_volume_hold5": -0.009576884422524468,
+        "short_volume_hold10": -0.009576884422524468,
+        "short_volume_hold21": -0.009576884422524468
+      },
+      "diagnostic_arm_data_gate_eligible": {
+        "consensus_breadth_guard": true,
+        "classic_12_1_hold21": true,
+        "consensus_band_3x": true,
+        "consensus_no_rank_exit": true,
+        "share_turnover_hold5": true,
+        "share_turnover_hold10": true,
+        "share_turnover_hold21": true,
+        "short_volume_hold5": true,
+        "short_volume_hold10": true,
+        "short_volume_hold21": true
+      },
+      "spy_buy_hold_return": -0.009531922698751805,
+      "return_attribution": {
+        "arms": {
+          "consensus": {
+            "status": "attributed",
+            "overnight_gross_return": 0.005095391856889897,
+            "execution_cost_fraction_of_open_equity": 0.0009813097198763834,
+            "intraday_return_after_open_cost": -0.022185828356033777,
+            "net_return": -0.01816790976407312,
+            "linked_net_return": -0.01816790976407312,
+            "reconciliation_error": 0.0
+          },
+          "consensus_market_guard": {
+            "status": "attributed",
+            "overnight_gross_return": 0.005095391856889897,
+            "execution_cost_fraction_of_open_equity": 0.0025,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": 0.0025826533772475013,
+            "linked_net_return": 0.0025826533772477234,
+            "reconciliation_error": 2.220446049250313e-16
+          },
+          "consensus_breadth_guard": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": 0.0,
+            "linked_net_return": 0.0,
+            "reconciliation_error": 0.0
+          },
+          "classic_12_1_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": -0.01588576879060899,
+            "execution_cost_fraction_of_open_equity": 0.001745603735320037,
+            "intraday_return_after_open_cost": -0.012973039233207917,
+            "net_return": -0.03034830875999972,
+            "linked_net_return": -0.030348308759999942,
+            "reconciliation_error": -2.220446049250313e-16
+          },
+          "consensus_band_3x": {
+            "status": "attributed",
+            "overnight_gross_return": 0.005095391856889897,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": -0.023729073328669692,
+            "net_return": -0.01875459039879024,
+            "linked_net_return": -0.01875459039879024,
+            "reconciliation_error": 0.0
+          },
+          "consensus_no_rank_exit": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0019210924384605033,
+            "execution_cost_fraction_of_open_equity": 0.0005017229171236247,
+            "intraday_return_after_open_cost": -0.022107160667362957,
+            "net_return": -0.020720111924061202,
+            "linked_net_return": -0.02072011192406109,
+            "reconciliation_error": 1.1102230246251565e-16
+          },
+          "share_turnover_hold5": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0009907532294266552,
+            "execution_cost_fraction_of_open_equity": 0.0032520471721436198,
+            "intraday_return_after_open_cost": -0.007177638911783246,
+            "net_return": -0.00942590095316198,
+            "linked_net_return": -0.009425900953162092,
+            "reconciliation_error": -1.1102230246251565e-16
+          },
+          "share_turnover_hold10": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0009907532294266552,
+            "execution_cost_fraction_of_open_equity": 0.0032520471721436198,
+            "intraday_return_after_open_cost": -0.007177638911783246,
+            "net_return": -0.00942590095316198,
+            "linked_net_return": -0.009425900953162092,
+            "reconciliation_error": -1.1102230246251565e-16
+          },
+          "share_turnover_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0009907532294266552,
+            "execution_cost_fraction_of_open_equity": 0.0032520471721436198,
+            "intraday_return_after_open_cost": -0.007177638911783246,
+            "net_return": -0.00942590095316198,
+            "linked_net_return": -0.009425900953162092,
+            "reconciliation_error": -1.1102230246251565e-16
+          },
+          "short_volume_hold5": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0055873216166313355,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": -0.015079949511273782,
+            "net_return": -0.009576884422524468,
+            "linked_net_return": -0.009576884422524468,
+            "reconciliation_error": 0.0
+          },
+          "short_volume_hold10": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0055873216166313355,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": -0.015079949511273782,
+            "net_return": -0.009576884422524468,
+            "linked_net_return": -0.009576884422524468,
+            "reconciliation_error": 0.0
+          },
+          "short_volume_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0055873216166313355,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": -0.015079949511273782,
+            "net_return": -0.009576884422524468,
+            "linked_net_return": -0.009576884422524468,
+            "reconciliation_error": 0.0
+          }
+        },
+        "spy_buy_hold": {
+          "status": "attributed",
+          "overnight_gross_return": -0.004422634412013959,
+          "execution_cost_fraction_of_open_equity": 0.0,
+          "intraday_return_after_open_cost": -0.00513198518100122,
+          "net_return": -0.009531922698751805,
+          "linked_net_return": -0.009531922698751694,
+          "reconciliation_error": 1.1102230246251565e-16
+        }
+      },
+      "primary_net_excess_vs_spy": -0.008635987065321316,
+      "primary_exits_at_open": 2,
+      "prior_market_risk_on": false
+    },
+    {
+      "from_close": "2026-12-07",
+      "to_close": "2026-12-08",
+      "decision_gate_from_prior_close_passed": false,
+      "current_valuation_complete": true,
+      "eligible": false,
+      "primary_net_return": 0.0003891527270869499,
+      "market_guard_net_return": 0.0,
+      "diagnostic_arm_net_returns": {
+        "consensus_breadth_guard": 0.0,
+        "classic_12_1_hold21": -0.011664976381605352,
+        "consensus_band_3x": 2.4445912011561433e-05,
+        "consensus_no_rank_exit": 0.007950245057607885,
+        "share_turnover_hold5": 0.010748809438108298,
+        "share_turnover_hold10": 0.010748809438108298,
+        "share_turnover_hold21": 0.010748809438108298,
+        "short_volume_hold5": -0.002600770901412197,
+        "short_volume_hold10": -0.002600770901412197,
+        "short_volume_hold21": -0.002600770901412197
+      },
+      "diagnostic_arm_data_gate_eligible": {
+        "consensus_breadth_guard": true,
+        "classic_12_1_hold21": true,
+        "consensus_band_3x": true,
+        "consensus_no_rank_exit": true,
+        "share_turnover_hold5": true,
+        "share_turnover_hold10": true,
+        "share_turnover_hold21": true,
+        "short_volume_hold5": true,
+        "short_volume_hold10": true,
+        "short_volume_hold21": true
+      },
+      "spy_buy_hold_return": 0.0044651116811134095,
+      "return_attribution": {
+        "arms": {
+          "consensus": {
+            "status": "attributed",
+            "overnight_gross_return": -0.0006653206191655769,
+            "execution_cost_fraction_of_open_equity": 0.0014988009595142493,
+            "intraday_return_after_open_cost": 0.0025578099837593182,
+            "net_return": 0.0003891527270869499,
+            "linked_net_return": 0.0003891527270869499,
+            "reconciliation_error": 0.0
+          },
+          "consensus_market_guard": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": 0.0,
+            "linked_net_return": 0.0,
+            "reconciliation_error": 0.0
+          },
+          "consensus_breadth_guard": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": 0.0,
+            "linked_net_return": 0.0,
+            "reconciliation_error": 0.0
+          },
+          "classic_12_1_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0032819402989094915,
+            "execution_cost_fraction_of_open_equity": 0.002493230815720568,
+            "intraday_return_after_open_cost": -0.012435796756854578,
+            "net_return": -0.011664976381605352,
+            "linked_net_return": -0.011664976381605463,
+            "reconciliation_error": -1.1102230246251565e-16
+          },
+          "consensus_band_3x": {
+            "status": "attributed",
+            "overnight_gross_return": -7.133622133559392e-05,
+            "execution_cost_fraction_of_open_equity": 0.0004931476685254985,
+            "intraday_return_after_open_cost": 0.0005892272111209795,
+            "net_return": 2.4445912011561433e-05,
+            "linked_net_return": 2.4445912011561433e-05,
+            "reconciliation_error": 0.0
+          },
+          "consensus_no_rank_exit": {
+            "status": "attributed",
+            "overnight_gross_return": -0.00028635223652528907,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": 0.008238956537764297,
+            "net_return": 0.007950245057607885,
+            "linked_net_return": 0.007950245057607885,
+            "reconciliation_error": 0.0
+          },
+          "share_turnover_hold5": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0044596103866245684,
+            "execution_cost_fraction_of_open_equity": 0.0025083778385067827,
+            "intraday_return_after_open_cost": 0.008791706960521894,
+            "net_return": 0.010748809438108298,
+            "linked_net_return": 0.01074880943810852,
+            "reconciliation_error": 2.220446049250313e-16
+          },
+          "share_turnover_hold10": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0044596103866245684,
+            "execution_cost_fraction_of_open_equity": 0.0025083778385067827,
+            "intraday_return_after_open_cost": 0.008791706960521894,
+            "net_return": 0.010748809438108298,
+            "linked_net_return": 0.01074880943810852,
+            "reconciliation_error": 2.220446049250313e-16
+          },
+          "share_turnover_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0044596103866245684,
+            "execution_cost_fraction_of_open_equity": 0.0025083778385067827,
+            "intraday_return_after_open_cost": 0.008791706960521894,
+            "net_return": 0.010748809438108298,
+            "linked_net_return": 0.01074880943810852,
+            "reconciliation_error": 2.220446049250313e-16
+          },
+          "short_volume_hold5": {
+            "status": "attributed",
+            "overnight_gross_return": -0.000274977297225254,
+            "execution_cost_fraction_of_open_equity": 0.0010009727440337475,
+            "intraday_return_after_open_cost": -0.0013267886557812858,
+            "net_return": -0.002600770901412197,
+            "linked_net_return": -0.002600770901412086,
+            "reconciliation_error": 1.1102230246251565e-16
+          },
+          "short_volume_hold10": {
+            "status": "attributed",
+            "overnight_gross_return": -0.000274977297225254,
+            "execution_cost_fraction_of_open_equity": 0.0010009727440337475,
+            "intraday_return_after_open_cost": -0.0013267886557812858,
+            "net_return": -0.002600770901412197,
+            "linked_net_return": -0.002600770901412086,
+            "reconciliation_error": 1.1102230246251565e-16
+          },
+          "short_volume_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": -0.000274977297225254,
+            "execution_cost_fraction_of_open_equity": 0.0010009727440337475,
+            "intraday_return_after_open_cost": -0.0013267886557812858,
+            "net_return": -0.002600770901412197,
+            "linked_net_return": -0.002600770901412086,
+            "reconciliation_error": 1.1102230246251565e-16
+          }
+        },
+        "spy_buy_hold": {
+          "status": "attributed",
+          "overnight_gross_return": 0.002287993101742769,
+          "execution_cost_fraction_of_open_equity": 0.0,
+          "intraday_return_after_open_cost": 0.0021721487180876853,
+          "net_return": 0.0044651116811134095,
+          "linked_net_return": 0.0044651116811134095,
+          "reconciliation_error": 0.0
+        }
+      },
+      "primary_net_excess_vs_spy": -0.00407595895402646,
+      "primary_exits_at_open": 3,
+      "prior_market_risk_on": false
+    },
+    {
+      "from_close": "2026-12-08",
+      "to_close": "2026-12-09",
+      "decision_gate_from_prior_close_passed": false,
+      "current_valuation_complete": true,
+      "eligible": false,
+      "primary_net_return": -0.0073933600053912585,
+      "market_guard_net_return": 0.0,
+      "diagnostic_arm_net_returns": {
+        "consensus_breadth_guard": 0.0,
+        "classic_12_1_hold21": -0.004376879594185312,
+        "consensus_band_3x": -0.007738453256898592,
+        "consensus_no_rank_exit": -0.007597850923664939,
+        "share_turnover_hold5": -0.0038374081793066672,
+        "share_turnover_hold10": -0.0038374081793066672,
+        "share_turnover_hold21": -0.0038374081793066672,
+        "short_volume_hold5": -0.006015522956131836,
+        "short_volume_hold10": -0.006015522956131836,
+        "short_volume_hold21": -0.006015522956131836
+      },
+      "diagnostic_arm_data_gate_eligible": {
+        "consensus_breadth_guard": false,
+        "classic_12_1_hold21": false,
+        "consensus_band_3x": false,
+        "consensus_no_rank_exit": false,
+        "share_turnover_hold5": false,
+        "share_turnover_hold10": false,
+        "share_turnover_hold21": false,
+        "short_volume_hold5": false,
+        "short_volume_hold10": false,
+        "short_volume_hold21": false
+      },
+      "spy_buy_hold_return": 0.0005384265507821784,
+      "return_attribution": {
+        "arms": {
+          "consensus": {
+            "status": "attributed",
+            "overnight_gross_return": -0.00490562406555517,
+            "execution_cost_fraction_of_open_equity": 0.0025,
+            "intraday_return_after_open_cost": 2.220446049250313e-16,
+            "net_return": -0.0073933600053912585,
+            "linked_net_return": -0.0073933600053910364,
+            "reconciliation_error": 2.220446049250313e-16
+          },
+          "consensus_market_guard": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": 0.0,
+            "linked_net_return": 0.0,
+            "reconciliation_error": 0.0
+          },
+          "consensus_breadth_guard": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": 0.0,
+            "linked_net_return": 0.0,
+            "reconciliation_error": 0.0
+          },
+          "classic_12_1_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": -0.0028929078518622475,
+            "execution_cost_fraction_of_open_equity": 0.001488277191094893,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": -0.004376879594185312,
+            "linked_net_return": -0.004376879594185312,
+            "reconciliation_error": 0.0
+          },
+          "consensus_band_3x": {
+            "status": "attributed",
+            "overnight_gross_return": -0.005251582212429606,
+            "execution_cost_fraction_of_open_equity": 0.0025,
+            "intraday_return_after_open_cost": -1.1102230246251565e-16,
+            "net_return": -0.007738453256898592,
+            "linked_net_return": -0.007738453256898592,
+            "reconciliation_error": 0.0
+          },
+          "consensus_no_rank_exit": {
+            "status": "attributed",
+            "overnight_gross_return": -0.005111104347109818,
+            "execution_cost_fraction_of_open_equity": 0.002499521893771895,
+            "intraday_return_after_open_cost": -2.220446049250313e-16,
+            "net_return": -0.007597850923664939,
+            "linked_net_return": -0.007597850923664939,
+            "reconciliation_error": 0.0
+          },
+          "share_turnover_hold5": {
+            "status": "attributed",
+            "overnight_gross_return": -0.0028289150673462826,
+            "execution_cost_fraction_of_open_equity": 0.001011354146945062,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": -0.0038374081793066672,
+            "linked_net_return": -0.0038374081793066672,
+            "reconciliation_error": 0.0
+          },
+          "share_turnover_hold10": {
+            "status": "attributed",
+            "overnight_gross_return": -0.0028289150673462826,
+            "execution_cost_fraction_of_open_equity": 0.001011354146945062,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": -0.0038374081793066672,
+            "linked_net_return": -0.0038374081793066672,
+            "reconciliation_error": 0.0
+          },
+          "share_turnover_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": -0.0028289150673462826,
+            "execution_cost_fraction_of_open_equity": 0.001011354146945062,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": -0.0038374081793066672,
+            "linked_net_return": -0.0038374081793066672,
+            "reconciliation_error": 0.0
+          },
+          "short_volume_hold5": {
+            "status": "attributed",
+            "overnight_gross_return": -0.003524333790608458,
+            "execution_cost_fraction_of_open_equity": 0.0025000000000000005,
+            "intraday_return_after_open_cost": 2.220446049250313e-16,
+            "net_return": -0.006015522956131836,
+            "linked_net_return": -0.006015522956131614,
+            "reconciliation_error": 2.220446049250313e-16
+          },
+          "short_volume_hold10": {
+            "status": "attributed",
+            "overnight_gross_return": -0.003524333790608458,
+            "execution_cost_fraction_of_open_equity": 0.0025000000000000005,
+            "intraday_return_after_open_cost": 2.220446049250313e-16,
+            "net_return": -0.006015522956131836,
+            "linked_net_return": -0.006015522956131614,
+            "reconciliation_error": 2.220446049250313e-16
+          },
+          "short_volume_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": -0.003524333790608458,
+            "execution_cost_fraction_of_open_equity": 0.0025000000000000005,
+            "intraday_return_after_open_cost": 2.220446049250313e-16,
+            "net_return": -0.006015522956131836,
+            "linked_net_return": -0.006015522956131614,
+            "reconciliation_error": 2.220446049250313e-16
+          }
+        },
+        "spy_buy_hold": {
+          "status": "attributed",
+          "overnight_gross_return": -0.002954352382398495,
+          "execution_cost_fraction_of_open_equity": 0.0,
+          "intraday_return_after_open_cost": 0.0035031284089415138,
+          "net_return": 0.0005384265507821784,
+          "linked_net_return": 0.0005384265507821784,
+          "reconciliation_error": 0.0
+        }
+      },
+      "primary_net_excess_vs_spy": -0.007931786556173437,
+      "primary_exits_at_open": 10,
+      "prior_market_risk_on": false
+    },
+    {
+      "from_close": "2026-12-09",
+      "to_close": "2026-12-10",
+      "decision_gate_from_prior_close_passed": false,
+      "current_valuation_complete": true,
+      "eligible": false,
+      "primary_net_return": -0.011011858938843044,
+      "market_guard_net_return": 0.0,
+      "diagnostic_arm_net_returns": {
+        "consensus_breadth_guard": 0.0,
+        "classic_12_1_hold21": -0.021617677374502042,
+        "consensus_band_3x": -0.011011858938842822,
+        "consensus_no_rank_exit": -0.011011858938842711,
+        "share_turnover_hold5": -0.04046776098337168,
+        "share_turnover_hold10": -0.04046776098337168,
+        "share_turnover_hold21": -0.04046776098337168,
+        "short_volume_hold5": -0.012981232077455385,
+        "short_volume_hold10": -0.012981232077455385,
+        "short_volume_hold21": -0.012981232077455385
+      },
+      "diagnostic_arm_data_gate_eligible": {
+        "consensus_breadth_guard": true,
+        "classic_12_1_hold21": true,
+        "consensus_band_3x": true,
+        "consensus_no_rank_exit": true,
+        "share_turnover_hold5": true,
+        "share_turnover_hold10": true,
+        "share_turnover_hold21": true,
+        "short_volume_hold5": true,
+        "short_volume_hold10": true,
+        "short_volume_hold21": true
+      },
+      "spy_buy_hold_return": -0.029320455329423956,
+      "return_attribution": {
+        "arms": {
+          "consensus": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.002,
+            "intraday_return_after_open_cost": -0.009029918776395807,
+            "net_return": -0.011011858938843044,
+            "linked_net_return": -0.011011858938843044,
+            "reconciliation_error": 0.0
+          },
+          "consensus_market_guard": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": 0.0,
+            "linked_net_return": 0.0,
+            "reconciliation_error": 0.0
+          },
+          "consensus_breadth_guard": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": 0.0,
+            "linked_net_return": 0.0,
+            "reconciliation_error": 0.0
+          },
+          "classic_12_1_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0017500000000000003,
+            "intraday_return_after_open_cost": -0.019902506761334315,
+            "net_return": -0.021617677374502042,
+            "linked_net_return": -0.021617677374502042,
+            "reconciliation_error": 0.0
+          },
+          "consensus_band_3x": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.002,
+            "intraday_return_after_open_cost": -0.009029918776395585,
+            "net_return": -0.011011858938842822,
+            "linked_net_return": -0.011011858938842822,
+            "reconciliation_error": 0.0
+          },
+          "consensus_no_rank_exit": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0020000000000000005,
+            "intraday_return_after_open_cost": -0.009029918776395474,
+            "net_return": -0.011011858938842711,
+            "linked_net_return": -0.011011858938842711,
+            "reconciliation_error": 0.0
+          },
+          "share_turnover_hold5": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.00225,
+            "intraday_return_after_open_cost": -0.03830394485930522,
+            "net_return": -0.04046776098337168,
+            "linked_net_return": -0.04046776098337179,
+            "reconciliation_error": -1.1102230246251565e-16
+          },
+          "share_turnover_hold10": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.00225,
+            "intraday_return_after_open_cost": -0.03830394485930522,
+            "net_return": -0.04046776098337168,
+            "linked_net_return": -0.04046776098337179,
+            "reconciliation_error": -1.1102230246251565e-16
+          },
+          "share_turnover_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.00225,
+            "intraday_return_after_open_cost": -0.03830394485930522,
+            "net_return": -0.04046776098337168,
+            "linked_net_return": -0.04046776098337179,
+            "reconciliation_error": -1.1102230246251565e-16
+          },
+          "short_volume_hold5": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.00225,
+            "intraday_return_after_open_cost": -0.010755431799003179,
+            "net_return": -0.012981232077455385,
+            "linked_net_return": -0.012981232077455385,
+            "reconciliation_error": 0.0
+          },
+          "short_volume_hold10": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.00225,
+            "intraday_return_after_open_cost": -0.010755431799003179,
+            "net_return": -0.012981232077455385,
+            "linked_net_return": -0.012981232077455385,
+            "reconciliation_error": 0.0
+          },
+          "short_volume_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.00225,
+            "intraday_return_after_open_cost": -0.010755431799003179,
+            "net_return": -0.012981232077455385,
+            "linked_net_return": -0.012981232077455385,
+            "reconciliation_error": 0.0
+          }
+        },
+        "spy_buy_hold": {
+          "status": "attributed",
+          "overnight_gross_return": -0.0093687175265178,
+          "execution_cost_fraction_of_open_equity": 0.0,
+          "intraday_return_after_open_cost": -0.0201404277816557,
+          "net_return": -0.029320455329423956,
+          "linked_net_return": -0.029320455329423956,
+          "reconciliation_error": 0.0
+        }
+      },
+      "primary_net_excess_vs_spy": 0.01830859639058091,
+      "primary_exits_at_open": 0,
+      "prior_market_risk_on": false
+    },
+    {
+      "from_close": "2026-12-10",
+      "to_close": "2026-12-11",
+      "decision_gate_from_prior_close_passed": false,
+      "current_valuation_complete": true,
+      "eligible": false,
+      "primary_net_return": -0.0031769232151703797,
+      "market_guard_net_return": 0.0,
+      "diagnostic_arm_net_returns": {
+        "consensus_breadth_guard": 0.0,
+        "classic_12_1_hold21": -0.01080857753335851,
+        "consensus_band_3x": -0.0031769232151704907,
+        "consensus_no_rank_exit": -0.0031769232151702687,
+        "share_turnover_hold5": -0.00014185742479311259,
+        "share_turnover_hold10": -0.00014185742479311259,
+        "share_turnover_hold21": -0.00014185742479311259,
+        "short_volume_hold5": -0.007881804516020052,
+        "short_volume_hold10": -0.007881804516020052,
+        "short_volume_hold21": -0.007881804516020052
+      },
+      "diagnostic_arm_data_gate_eligible": {
+        "consensus_breadth_guard": false,
+        "classic_12_1_hold21": false,
+        "consensus_band_3x": false,
+        "consensus_no_rank_exit": false,
+        "share_turnover_hold5": false,
+        "share_turnover_hold10": false,
+        "share_turnover_hold21": false,
+        "short_volume_hold5": false,
+        "short_volume_hold10": false,
+        "short_volume_hold21": false
+      },
+      "spy_buy_hold_return": 0.002544389520033663,
+      "return_attribution": {
+        "arms": {
+          "consensus": {
+            "status": "attributed",
+            "overnight_gross_return": -0.0011803857422520991,
+            "execution_cost_fraction_of_open_equity": 0.001998896942369376,
+            "intraday_return_after_open_cost": 2.220446049250313e-16,
+            "net_return": -0.0031769232151703797,
+            "linked_net_return": -0.0031769232151701576,
+            "reconciliation_error": 2.220446049250313e-16
+          },
+          "consensus_market_guard": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": 0.0,
+            "linked_net_return": 0.0,
+            "reconciliation_error": 0.0
+          },
+          "consensus_breadth_guard": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": 0.0,
+            "linked_net_return": 0.0,
+            "reconciliation_error": 0.0
+          },
+          "classic_12_1_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": -0.009093410888794007,
+            "execution_cost_fraction_of_open_equity": 0.0017309064884743098,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": -0.01080857753335851,
+            "linked_net_return": -0.01080857753335851,
+            "reconciliation_error": 0.0
+          },
+          "consensus_band_3x": {
+            "status": "attributed",
+            "overnight_gross_return": -0.0011803857422522102,
+            "execution_cost_fraction_of_open_equity": 0.0019988969423693757,
+            "intraday_return_after_open_cost": 2.220446049250313e-16,
+            "net_return": -0.0031769232151704907,
+            "linked_net_return": -0.0031769232151702687,
+            "reconciliation_error": 2.220446049250313e-16
+          },
+          "consensus_no_rank_exit": {
+            "status": "attributed",
+            "overnight_gross_return": -0.0011803857422520991,
+            "execution_cost_fraction_of_open_equity": 0.001998896942369375,
+            "intraday_return_after_open_cost": 2.220446049250313e-16,
+            "net_return": -0.0031769232151702687,
+            "linked_net_return": -0.0031769232151701576,
+            "reconciliation_error": 1.1102230246251565e-16
+          },
+          "share_turnover_hold5": {
+            "status": "attributed",
+            "overnight_gross_return": 0.002108733022330167,
+            "execution_cost_fraction_of_open_equity": 0.002245854539492448,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": -0.00014185742479311259,
+            "linked_net_return": -0.00014185742479300156,
+            "reconciliation_error": 1.1102230246251565e-16
+          },
+          "share_turnover_hold10": {
+            "status": "attributed",
+            "overnight_gross_return": 0.002108733022330167,
+            "execution_cost_fraction_of_open_equity": 0.002245854539492448,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": -0.00014185742479311259,
+            "linked_net_return": -0.00014185742479300156,
+            "reconciliation_error": 1.1102230246251565e-16
+          },
+          "share_turnover_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": 0.002108733022330167,
+            "execution_cost_fraction_of_open_equity": 0.002245854539492448,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": -0.00014185742479311259,
+            "linked_net_return": -0.00014185742479300156,
+            "reconciliation_error": 1.1102230246251565e-16
+          },
+          "short_volume_hold5": {
+            "status": "attributed",
+            "overnight_gross_return": -0.005643502282129176,
+            "execution_cost_fraction_of_open_equity": 0.002251005790204904,
+            "intraday_return_after_open_cost": -1.1102230246251565e-16,
+            "net_return": -0.007881804516020052,
+            "linked_net_return": -0.007881804516020052,
+            "reconciliation_error": 0.0
+          },
+          "short_volume_hold10": {
+            "status": "attributed",
+            "overnight_gross_return": -0.005643502282129176,
+            "execution_cost_fraction_of_open_equity": 0.002251005790204904,
+            "intraday_return_after_open_cost": -1.1102230246251565e-16,
+            "net_return": -0.007881804516020052,
+            "linked_net_return": -0.007881804516020052,
+            "reconciliation_error": 0.0
+          },
+          "short_volume_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": -0.005643502282129176,
+            "execution_cost_fraction_of_open_equity": 0.002251005790204904,
+            "intraday_return_after_open_cost": -1.1102230246251565e-16,
+            "net_return": -0.007881804516020052,
+            "linked_net_return": -0.007881804516020052,
+            "reconciliation_error": 0.0
+          }
+        },
+        "spy_buy_hold": {
+          "status": "attributed",
+          "overnight_gross_return": -0.0009381281372157213,
+          "execution_cost_fraction_of_open_equity": 0.0,
+          "intraday_return_after_open_cost": 0.003485787772839588,
+          "net_return": 0.002544389520033663,
+          "linked_net_return": 0.002544389520033885,
+          "reconciliation_error": 2.220446049250313e-16
+        }
+      },
+      "primary_net_excess_vs_spy": -0.005721312735204043,
+      "primary_exits_at_open": 8,
+      "prior_market_risk_on": false
+    },
+    {
+      "from_close": "2026-12-11",
+      "to_close": "2026-12-14",
+      "decision_gate_from_prior_close_passed": false,
+      "current_valuation_complete": true,
+      "eligible": false,
+      "primary_net_return": -0.011511183788030621,
+      "market_guard_net_return": 0.0,
+      "diagnostic_arm_net_returns": {
+        "consensus_breadth_guard": 0.0,
+        "classic_12_1_hold21": -0.01067573354662299,
+        "consensus_band_3x": -0.011511183788030954,
+        "consensus_no_rank_exit": -0.011511183788030954,
+        "share_turnover_hold5": -0.013730990522124897,
+        "share_turnover_hold10": -0.013730990522124897,
+        "share_turnover_hold21": -0.013730990522124897,
+        "short_volume_hold5": -0.0074035523792540525,
+        "short_volume_hold10": -0.0074035523792540525,
+        "short_volume_hold21": -0.0074035523792540525
+      },
+      "diagnostic_arm_data_gate_eligible": {
+        "consensus_breadth_guard": true,
+        "classic_12_1_hold21": true,
+        "consensus_band_3x": true,
+        "consensus_no_rank_exit": true,
+        "share_turnover_hold5": true,
+        "share_turnover_hold10": true,
+        "share_turnover_hold21": true,
+        "short_volume_hold5": true,
+        "short_volume_hold10": true,
+        "short_volume_hold21": true
+      },
+      "spy_buy_hold_return": -0.01114433154650285,
+      "return_attribution": {
+        "arms": {
+          "consensus": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0022500000000000007,
+            "intraday_return_after_open_cost": -0.009282068442025171,
+            "net_return": -0.011511183788030621,
+            "linked_net_return": -0.011511183788030621,
+            "reconciliation_error": 0.0
+          },
+          "consensus_market_guard": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": 0.0,
+            "linked_net_return": 0.0,
+            "reconciliation_error": 0.0
+          },
+          "consensus_breadth_guard": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": 0.0,
+            "linked_net_return": 0.0,
+            "reconciliation_error": 0.0
+          },
+          "classic_12_1_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0017499999999999996,
+            "intraday_return_after_open_cost": -0.008941380963308765,
+            "net_return": -0.01067573354662299,
+            "linked_net_return": -0.01067573354662299,
+            "reconciliation_error": 0.0
+          },
+          "consensus_band_3x": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0022500000000000003,
+            "intraday_return_after_open_cost": -0.009282068442025615,
+            "net_return": -0.011511183788030954,
+            "linked_net_return": -0.011511183788031065,
+            "reconciliation_error": -1.1102230246251565e-16
+          },
+          "consensus_no_rank_exit": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0022500000000000003,
+            "intraday_return_after_open_cost": -0.009282068442025504,
+            "net_return": -0.011511183788030954,
+            "linked_net_return": -0.011511183788030954,
+            "reconciliation_error": 0.0
+          },
+          "share_turnover_hold5": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0022500000000000007,
+            "intraday_return_after_open_cost": -0.011506881004384795,
+            "net_return": -0.013730990522124897,
+            "linked_net_return": -0.013730990522124897,
+            "reconciliation_error": 0.0
+          },
+          "share_turnover_hold10": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0022500000000000007,
+            "intraday_return_after_open_cost": -0.011506881004384795,
+            "net_return": -0.013730990522124897,
+            "linked_net_return": -0.013730990522124897,
+            "reconciliation_error": 0.0
+          },
+          "share_turnover_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0022500000000000007,
+            "intraday_return_after_open_cost": -0.011506881004384795,
+            "net_return": -0.013730990522124897,
+            "linked_net_return": -0.013730990522124897,
+            "reconciliation_error": 0.0
+          },
+          "short_volume_hold5": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0022500000000000003,
+            "intraday_return_after_open_cost": -0.005165174020800856,
+            "net_return": -0.0074035523792540525,
+            "linked_net_return": -0.0074035523792540525,
+            "reconciliation_error": 0.0
+          },
+          "short_volume_hold10": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0022500000000000003,
+            "intraday_return_after_open_cost": -0.005165174020800856,
+            "net_return": -0.0074035523792540525,
+            "linked_net_return": -0.0074035523792540525,
+            "reconciliation_error": 0.0
+          },
+          "short_volume_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0022500000000000003,
+            "intraday_return_after_open_cost": -0.005165174020800856,
+            "net_return": -0.0074035523792540525,
+            "linked_net_return": -0.0074035523792540525,
+            "reconciliation_error": 0.0
+          }
+        },
+        "spy_buy_hold": {
+          "status": "attributed",
+          "overnight_gross_return": 0.0032043696012045153,
+          "execution_cost_fraction_of_open_equity": 0.0,
+          "intraday_return_after_open_cost": -0.01430286946757553,
+          "net_return": -0.01114433154650285,
+          "linked_net_return": -0.011144331546502961,
+          "reconciliation_error": -1.1102230246251565e-16
+        }
+      },
+      "primary_net_excess_vs_spy": -0.00036685224152777085,
+      "primary_exits_at_open": 0,
+      "prior_market_risk_on": false
+    },
+    {
+      "from_close": "2026-12-14",
+      "to_close": "2026-12-15",
+      "decision_gate_from_prior_close_passed": false,
+      "current_valuation_complete": true,
+      "eligible": false,
+      "primary_net_return": 0.003196046536467989,
+      "market_guard_net_return": 0.0,
+      "diagnostic_arm_net_returns": {
+        "consensus_breadth_guard": 0.0,
+        "classic_12_1_hold21": 0.0024004240512338626,
+        "consensus_band_3x": 0.003196046536467767,
+        "consensus_no_rank_exit": 0.003196046536467767,
+        "share_turnover_hold5": 0.007166720808172711,
+        "share_turnover_hold10": 0.007166720808172711,
+        "share_turnover_hold21": 0.007166720808172711,
+        "short_volume_hold5": 0.004475703944267995,
+        "short_volume_hold10": 0.004475703944267995,
+        "short_volume_hold21": 0.004475703944267995
+      },
+      "diagnostic_arm_data_gate_eligible": {
+        "consensus_breadth_guard": false,
+        "classic_12_1_hold21": false,
+        "consensus_band_3x": false,
+        "consensus_no_rank_exit": false,
+        "share_turnover_hold5": false,
+        "share_turnover_hold10": false,
+        "share_turnover_hold21": false,
+        "short_volume_hold5": false,
+        "short_volume_hold10": false,
+        "short_volume_hold21": false
+      },
+      "spy_buy_hold_return": -0.012703763022249848,
+      "return_attribution": {
+        "arms": {
+          "consensus": {
+            "status": "attributed",
+            "overnight_gross_return": 0.005462481937198671,
+            "execution_cost_fraction_of_open_equity": 0.0022541222983914343,
+            "intraday_return_after_open_cost": -1.1102230246251565e-16,
+            "net_return": 0.003196046536467989,
+            "linked_net_return": 0.003196046536467767,
+            "reconciliation_error": -2.220446049250313e-16
+          },
+          "consensus_market_guard": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": 0.0,
+            "linked_net_return": 0.0,
+            "reconciliation_error": 0.0
+          },
+          "consensus_breadth_guard": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": 0.0,
+            "linked_net_return": 0.0,
+            "reconciliation_error": 0.0
+          },
+          "classic_12_1_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": 0.004157145925369088,
+            "execution_cost_fraction_of_open_equity": 0.0017494491586934194,
+            "intraday_return_after_open_cost": -1.1102230246251565e-16,
+            "net_return": 0.0024004240512338626,
+            "linked_net_return": 0.0024004240512336406,
+            "reconciliation_error": -2.220446049250313e-16
+          },
+          "consensus_band_3x": {
+            "status": "attributed",
+            "overnight_gross_return": 0.005462481937198449,
+            "execution_cost_fraction_of_open_equity": 0.002254122298391435,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": 0.003196046536467767,
+            "linked_net_return": 0.003196046536467767,
+            "reconciliation_error": 0.0
+          },
+          "consensus_no_rank_exit": {
+            "status": "attributed",
+            "overnight_gross_return": 0.005462481937198449,
+            "execution_cost_fraction_of_open_equity": 0.0022541222983914347,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": 0.003196046536467767,
+            "linked_net_return": 0.003196046536467767,
+            "reconciliation_error": 0.0
+          },
+          "share_turnover_hold5": {
+            "status": "attributed",
+            "overnight_gross_return": 0.009442549956311552,
+            "execution_cost_fraction_of_open_equity": 0.0022545405364942698,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": 0.007166720808172711,
+            "linked_net_return": 0.007166720808172933,
+            "reconciliation_error": 2.220446049250313e-16
+          },
+          "share_turnover_hold10": {
+            "status": "attributed",
+            "overnight_gross_return": 0.009442549956311552,
+            "execution_cost_fraction_of_open_equity": 0.0022545405364942698,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": 0.007166720808172711,
+            "linked_net_return": 0.007166720808172933,
+            "reconciliation_error": 2.220446049250313e-16
+          },
+          "share_turnover_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": 0.009442549956311552,
+            "execution_cost_fraction_of_open_equity": 0.0022545405364942698,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": 0.007166720808172711,
+            "linked_net_return": 0.007166720808172933,
+            "reconciliation_error": 2.220446049250313e-16
+          },
+          "short_volume_hold5": {
+            "status": "attributed",
+            "overnight_gross_return": 0.006746372136761991,
+            "execution_cost_fraction_of_open_equity": 0.0022554520734698364,
+            "intraday_return_after_open_cost": 2.220446049250313e-16,
+            "net_return": 0.004475703944267995,
+            "linked_net_return": 0.004475703944267995,
+            "reconciliation_error": 0.0
+          },
+          "short_volume_hold10": {
+            "status": "attributed",
+            "overnight_gross_return": 0.006746372136761991,
+            "execution_cost_fraction_of_open_equity": 0.0022554520734698364,
+            "intraday_return_after_open_cost": 2.220446049250313e-16,
+            "net_return": 0.004475703944267995,
+            "linked_net_return": 0.004475703944267995,
+            "reconciliation_error": 0.0
+          },
+          "short_volume_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": 0.006746372136761991,
+            "execution_cost_fraction_of_open_equity": 0.0022554520734698364,
+            "intraday_return_after_open_cost": 2.220446049250313e-16,
+            "net_return": 0.004475703944267995,
+            "linked_net_return": 0.004475703944267995,
+            "reconciliation_error": 0.0
+          }
+        },
+        "spy_buy_hold": {
+          "status": "attributed",
+          "overnight_gross_return": 0.005333914195472023,
+          "execution_cost_fraction_of_open_equity": 0.0,
+          "intraday_return_after_open_cost": -0.01794197625587568,
+          "net_return": -0.012703763022249848,
+          "linked_net_return": -0.012703763022249737,
+          "reconciliation_error": 1.1102230246251565e-16
+        }
+      },
+      "primary_net_excess_vs_spy": 0.015899809558717837,
+      "primary_exits_at_open": 9,
+      "prior_market_risk_on": false
+    },
+    {
+      "from_close": "2026-12-15",
+      "to_close": "2026-12-16",
+      "decision_gate_from_prior_close_passed": false,
+      "current_valuation_complete": true,
+      "eligible": false,
+      "primary_net_return": 0.003576198954029497,
+      "market_guard_net_return": 0.0,
+      "diagnostic_arm_net_returns": {
+        "consensus_breadth_guard": 0.0,
+        "classic_12_1_hold21": 0.015099609304065842,
+        "consensus_band_3x": 0.003576198954029497,
+        "consensus_no_rank_exit": 0.003576198954029497,
+        "share_turnover_hold5": 0.0060306644282406285,
+        "share_turnover_hold10": 0.0060306644282406285,
+        "share_turnover_hold21": 0.0060306644282406285,
+        "short_volume_hold5": 0.0033324570237311946,
+        "short_volume_hold10": 0.0033324570237311946,
+        "short_volume_hold21": 0.0033324570237311946
+      },
+      "diagnostic_arm_data_gate_eligible": {
+        "consensus_breadth_guard": true,
+        "classic_12_1_hold21": true,
+        "consensus_band_3x": true,
+        "consensus_no_rank_exit": true,
+        "share_turnover_hold5": true,
+        "share_turnover_hold10": true,
+        "share_turnover_hold21": true,
+        "short_volume_hold5": true,
+        "short_volume_hold10": true,
+        "short_volume_hold21": true
+      },
+      "spy_buy_hold_return": 0.011008346296260685,
+      "return_attribution": {
+        "arms": {
+          "consensus": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0024937655860349127,
+            "intraday_return_after_open_cost": 0.006085139451414534,
+            "net_return": 0.003576198954029497,
+            "linked_net_return": 0.003576198954029497,
+            "reconciliation_error": 0.0
+          },
+          "consensus_market_guard": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": 0.0,
+            "linked_net_return": 0.0,
+            "reconciliation_error": 0.0
+          },
+          "consensus_breadth_guard": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": 0.0,
+            "linked_net_return": 0.0,
+            "reconciliation_error": 0.0
+          },
+          "classic_12_1_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0017500000000000003,
+            "intraday_return_after_open_cost": 0.016879147812738138,
+            "net_return": 0.015099609304065842,
+            "linked_net_return": 0.015099609304065842,
+            "reconciliation_error": 0.0
+          },
+          "consensus_band_3x": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.002493765586034914,
+            "intraday_return_after_open_cost": 0.006085139451414756,
+            "net_return": 0.003576198954029497,
+            "linked_net_return": 0.003576198954029719,
+            "reconciliation_error": 2.220446049250313e-16
+          },
+          "consensus_no_rank_exit": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0024937655860349127,
+            "intraday_return_after_open_cost": 0.006085139451414534,
+            "net_return": 0.003576198954029497,
+            "linked_net_return": 0.003576198954029497,
+            "reconciliation_error": 0.0
+          },
+          "share_turnover_hold5": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0022500000000000003,
+            "intraday_return_after_open_cost": 0.008299337938602491,
+            "net_return": 0.0060306644282406285,
+            "linked_net_return": 0.0060306644282406285,
+            "reconciliation_error": 0.0
+          },
+          "share_turnover_hold10": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0022500000000000003,
+            "intraday_return_after_open_cost": 0.008299337938602491,
+            "net_return": 0.0060306644282406285,
+            "linked_net_return": 0.0060306644282406285,
+            "reconciliation_error": 0.0
+          },
+          "share_turnover_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0022500000000000003,
+            "intraday_return_after_open_cost": 0.008299337938602491,
+            "net_return": 0.0060306644282406285,
+            "linked_net_return": 0.0060306644282406285,
+            "reconciliation_error": 0.0
+          },
+          "short_volume_hold5": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0022500000000000003,
+            "intraday_return_after_open_cost": 0.005595045876954252,
+            "net_return": 0.0033324570237311946,
+            "linked_net_return": 0.0033324570237311946,
+            "reconciliation_error": 0.0
+          },
+          "short_volume_hold10": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0022500000000000003,
+            "intraday_return_after_open_cost": 0.005595045876954252,
+            "net_return": 0.0033324570237311946,
+            "linked_net_return": 0.0033324570237311946,
+            "reconciliation_error": 0.0
+          },
+          "short_volume_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0022500000000000003,
+            "intraday_return_after_open_cost": 0.005595045876954252,
+            "net_return": 0.0033324570237311946,
+            "linked_net_return": 0.0033324570237311946,
+            "reconciliation_error": 0.0
+          }
+        },
+        "spy_buy_hold": {
+          "status": "attributed",
+          "overnight_gross_return": 0.0048361343863700945,
+          "execution_cost_fraction_of_open_equity": 0.0,
+          "intraday_return_after_open_cost": 0.006142505925764485,
+          "net_return": 0.011008346296260685,
+          "linked_net_return": 0.011008346296260685,
+          "reconciliation_error": 0.0
+        }
+      },
+      "primary_net_excess_vs_spy": -0.007432147342231188,
+      "primary_exits_at_open": 0,
+      "prior_market_risk_on": false
+    },
+    {
+      "from_close": "2026-12-16",
+      "to_close": "2026-12-17",
+      "decision_gate_from_prior_close_passed": false,
+      "current_valuation_complete": true,
+      "eligible": false,
+      "primary_net_return": 0.0014274900609057006,
+      "market_guard_net_return": 0.0,
+      "diagnostic_arm_net_returns": {
+        "consensus_breadth_guard": 0.0,
+        "classic_12_1_hold21": 0.046897040884821495,
+        "consensus_band_3x": 0.0014274900609057006,
+        "consensus_no_rank_exit": 0.0014274900609057006,
+        "share_turnover_hold5": 0.02957610292619517,
+        "share_turnover_hold10": 0.02957610292619517,
+        "share_turnover_hold21": 0.02957610292619517,
+        "short_volume_hold5": 0.004138004768706294,
+        "short_volume_hold10": 0.004138004768706294,
+        "short_volume_hold21": 0.004138004768706294
+      },
+      "diagnostic_arm_data_gate_eligible": {
+        "consensus_breadth_guard": true,
+        "classic_12_1_hold21": true,
+        "consensus_band_3x": true,
+        "consensus_no_rank_exit": true,
+        "share_turnover_hold5": true,
+        "share_turnover_hold10": true,
+        "share_turnover_hold21": true,
+        "short_volume_hold5": true,
+        "short_volume_hold10": true,
+        "short_volume_hold21": true
+      },
+      "spy_buy_hold_return": 0.03302447666180197,
+      "return_attribution": {
+        "arms": {
+          "consensus": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0007020574904725851,
+            "execution_cost_fraction_of_open_equity": 0.000983162487585053,
+            "intraday_return_after_open_cost": 0.0017097670988264202,
+            "net_return": 0.0014274900609057006,
+            "linked_net_return": 0.0014274900609059227,
+            "reconciliation_error": 2.220446049250313e-16
+          },
+          "consensus_market_guard": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": 0.0,
+            "linked_net_return": 0.0,
+            "reconciliation_error": 0.0
+          },
+          "consensus_breadth_guard": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": 0.0,
+            "linked_net_return": 0.0,
+            "reconciliation_error": 0.0
+          },
+          "classic_12_1_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": 0.03763599432515585,
+            "execution_cost_fraction_of_open_equity": 0.0020462677555408686,
+            "intraday_return_after_open_cost": 0.010993904267127652,
+            "net_return": 0.046897040884821495,
+            "linked_net_return": 0.04689704088482172,
+            "reconciliation_error": 2.220446049250313e-16
+          },
+          "consensus_band_3x": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0007020574904725851,
+            "execution_cost_fraction_of_open_equity": 0.0009831624875850523,
+            "intraday_return_after_open_cost": 0.0017097670988261982,
+            "net_return": 0.0014274900609057006,
+            "linked_net_return": 0.0014274900609057006,
+            "reconciliation_error": 0.0
+          },
+          "consensus_no_rank_exit": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0007020574904725851,
+            "execution_cost_fraction_of_open_equity": 0.0009831624875850523,
+            "intraday_return_after_open_cost": 0.0017097670988261982,
+            "net_return": 0.0014274900609057006,
+            "linked_net_return": 0.0014274900609057006,
+            "reconciliation_error": 0.0
+          },
+          "share_turnover_hold5": {
+            "status": "attributed",
+            "overnight_gross_return": 0.02115551333045329,
+            "execution_cost_fraction_of_open_equity": 0.002761465280408963,
+            "intraday_return_after_open_cost": 0.011038084875420795,
+            "net_return": 0.02957610292619517,
+            "linked_net_return": 0.02957610292619517,
+            "reconciliation_error": 0.0
+          },
+          "share_turnover_hold10": {
+            "status": "attributed",
+            "overnight_gross_return": 0.02115551333045329,
+            "execution_cost_fraction_of_open_equity": 0.002761465280408963,
+            "intraday_return_after_open_cost": 0.011038084875420795,
+            "net_return": 0.02957610292619517,
+            "linked_net_return": 0.02957610292619517,
+            "reconciliation_error": 0.0
+          },
+          "share_turnover_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": 0.02115551333045329,
+            "execution_cost_fraction_of_open_equity": 0.002761465280408963,
+            "intraday_return_after_open_cost": 0.011038084875420795,
+            "net_return": 0.02957610292619517,
+            "linked_net_return": 0.02957610292619517,
+            "reconciliation_error": 0.0
+          },
+          "short_volume_hold5": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0032523531117780724,
+            "execution_cost_fraction_of_open_equity": 0.0004990770613217211,
+            "intraday_return_after_open_cost": 0.0013825476019986294,
+            "net_return": 0.004138004768706294,
+            "linked_net_return": 0.004138004768706516,
+            "reconciliation_error": 2.220446049250313e-16
+          },
+          "short_volume_hold10": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0032523531117780724,
+            "execution_cost_fraction_of_open_equity": 0.0004990770613217211,
+            "intraday_return_after_open_cost": 0.0013825476019986294,
+            "net_return": 0.004138004768706294,
+            "linked_net_return": 0.004138004768706516,
+            "reconciliation_error": 2.220446049250313e-16
+          },
+          "short_volume_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0032523531117780724,
+            "execution_cost_fraction_of_open_equity": 0.0004990770613217211,
+            "intraday_return_after_open_cost": 0.0013825476019986294,
+            "net_return": 0.004138004768706294,
+            "linked_net_return": 0.004138004768706516,
+            "reconciliation_error": 2.220446049250313e-16
+          }
+        },
+        "spy_buy_hold": {
+          "status": "attributed",
+          "overnight_gross_return": 0.012583420847886773,
+          "execution_cost_fraction_of_open_equity": 0.0,
+          "intraday_return_after_open_cost": 0.020187033871045257,
+          "net_return": 0.03302447666180197,
+          "linked_net_return": 0.03302447666180197,
+          "reconciliation_error": 0.0
+        }
+      },
+      "primary_net_excess_vs_spy": -0.03159698660089627,
+      "primary_exits_at_open": 2,
+      "prior_market_risk_on": false
+    },
+    {
+      "from_close": "2026-12-17",
+      "to_close": "2026-12-18",
+      "decision_gate_from_prior_close_passed": false,
+      "current_valuation_complete": true,
+      "eligible": false,
+      "primary_net_return": 0.012367474630381459,
+      "market_guard_net_return": 0.0,
+      "diagnostic_arm_net_returns": {
+        "consensus_breadth_guard": 0.0,
+        "classic_12_1_hold21": 0.0067603900459867194,
+        "consensus_band_3x": 0.012367474630381459,
+        "consensus_no_rank_exit": 0.012367474630381459,
+        "share_turnover_hold5": 0.02446190845003482,
+        "share_turnover_hold10": 0.02446190845003482,
+        "share_turnover_hold21": 0.02446190845003482,
+        "short_volume_hold5": 0.016540220939629702,
+        "short_volume_hold10": 0.016540220939629702,
+        "short_volume_hold21": 0.016540220939629702
+      },
+      "diagnostic_arm_data_gate_eligible": {
+        "consensus_breadth_guard": true,
+        "classic_12_1_hold21": true,
+        "consensus_band_3x": true,
+        "consensus_no_rank_exit": true,
+        "share_turnover_hold5": true,
+        "share_turnover_hold10": true,
+        "share_turnover_hold21": true,
+        "short_volume_hold5": true,
+        "short_volume_hold10": true,
+        "short_volume_hold21": true
+      },
+      "spy_buy_hold_return": 0.011472035809373171,
+      "return_attribution": {
+        "arms": {
+          "consensus": {
+            "status": "attributed",
+            "overnight_gross_return": 0.00389236423326933,
+            "execution_cost_fraction_of_open_equity": 0.0007317870192604457,
+            "intraday_return_after_open_cost": 0.009180755461767998,
+            "net_return": 0.012367474630381459,
+            "linked_net_return": 0.012367474630381459,
+            "reconciliation_error": 0.0
+          },
+          "consensus_market_guard": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": 0.0,
+            "linked_net_return": 0.0,
+            "reconciliation_error": 0.0
+          },
+          "consensus_breadth_guard": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": 0.0,
+            "linked_net_return": 0.0,
+            "reconciliation_error": 0.0
+          },
+          "classic_12_1_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": -0.006113833363483145,
+            "execution_cost_fraction_of_open_equity": 0.0017395298601430391,
+            "intraday_return_after_open_cost": 0.014718551671643043,
+            "net_return": 0.0067603900459867194,
+            "linked_net_return": 0.0067603900459867194,
+            "reconciliation_error": 0.0
+          },
+          "consensus_band_3x": {
+            "status": "attributed",
+            "overnight_gross_return": 0.00389236423326933,
+            "execution_cost_fraction_of_open_equity": 0.0007317870192604451,
+            "intraday_return_after_open_cost": 0.009180755461767998,
+            "net_return": 0.012367474630381459,
+            "linked_net_return": 0.012367474630381459,
+            "reconciliation_error": 0.0
+          },
+          "consensus_no_rank_exit": {
+            "status": "attributed",
+            "overnight_gross_return": 0.00389236423326933,
+            "execution_cost_fraction_of_open_equity": 0.0007317870192604451,
+            "intraday_return_after_open_cost": 0.00918075546176822,
+            "net_return": 0.012367474630381459,
+            "linked_net_return": 0.01236747463038168,
+            "reconciliation_error": 2.220446049250313e-16
+          },
+          "share_turnover_hold5": {
+            "status": "attributed",
+            "overnight_gross_return": 0.002359468579891555,
+            "execution_cost_fraction_of_open_equity": 0.0022657023745363707,
+            "intraday_return_after_open_cost": 0.024371333176390397,
+            "net_return": 0.02446190845003482,
+            "linked_net_return": 0.024461908450034597,
+            "reconciliation_error": -2.220446049250313e-16
+          },
+          "share_turnover_hold10": {
+            "status": "attributed",
+            "overnight_gross_return": 0.002359468579891555,
+            "execution_cost_fraction_of_open_equity": 0.0022657023745363707,
+            "intraday_return_after_open_cost": 0.024371333176390397,
+            "net_return": 0.02446190845003482,
+            "linked_net_return": 0.024461908450034597,
+            "reconciliation_error": -2.220446049250313e-16
+          },
+          "share_turnover_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": 0.002359468579891555,
+            "execution_cost_fraction_of_open_equity": 0.0022657023745363707,
+            "intraday_return_after_open_cost": 0.024371333176390397,
+            "net_return": 0.02446190845003482,
+            "linked_net_return": 0.024461908450034597,
+            "reconciliation_error": -2.220446049250313e-16
+          },
+          "short_volume_hold5": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0056818279362120805,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": 0.010797046045567527,
+            "net_return": 0.016540220939629702,
+            "linked_net_return": 0.016540220939629924,
+            "reconciliation_error": 2.220446049250313e-16
+          },
+          "short_volume_hold10": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0056818279362120805,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": 0.010797046045567527,
+            "net_return": 0.016540220939629702,
+            "linked_net_return": 0.016540220939629924,
+            "reconciliation_error": 2.220446049250313e-16
+          },
+          "short_volume_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0056818279362120805,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": 0.010797046045567527,
+            "net_return": 0.016540220939629702,
+            "linked_net_return": 0.016540220939629924,
+            "reconciliation_error": 2.220446049250313e-16
+          }
+        },
+        "spy_buy_hold": {
+          "status": "attributed",
+          "overnight_gross_return": -0.0030175541634591685,
+          "execution_cost_fraction_of_open_equity": 0.0,
+          "intraday_return_after_open_cost": 0.014533445431603953,
+          "net_return": 0.011472035809373171,
+          "linked_net_return": 0.011472035809373171,
+          "reconciliation_error": 0.0
+        }
+      },
+      "primary_net_excess_vs_spy": 0.0008954388210082875,
+      "primary_exits_at_open": 2,
+      "prior_market_risk_on": false
+    },
+    {
+      "from_close": "2026-12-18",
+      "to_close": "2026-12-21",
+      "decision_gate_from_prior_close_passed": false,
+      "current_valuation_complete": true,
+      "eligible": false,
+      "primary_net_return": 1.668500129814454e-05,
+      "market_guard_net_return": 0.0,
+      "diagnostic_arm_net_returns": {
+        "consensus_breadth_guard": 0.0,
+        "classic_12_1_hold21": -0.0009130163723413132,
+        "consensus_band_3x": -5.1807420730076714e-05,
+        "consensus_no_rank_exit": -5.1807420730187737e-05,
+        "share_turnover_hold5": -0.002921248651376329,
+        "share_turnover_hold10": -0.002921248651376329,
+        "share_turnover_hold21": -0.002921248651376329,
+        "short_volume_hold5": 0.002162209820565808,
+        "short_volume_hold10": 0.002162209820565808,
+        "short_volume_hold21": 0.002162209820565808
+      },
+      "diagnostic_arm_data_gate_eligible": {
+        "consensus_breadth_guard": true,
+        "classic_12_1_hold21": true,
+        "consensus_band_3x": true,
+        "consensus_no_rank_exit": true,
+        "share_turnover_hold5": true,
+        "share_turnover_hold10": true,
+        "share_turnover_hold21": true,
+        "short_volume_hold5": true,
+        "short_volume_hold10": true,
+        "short_volume_hold21": true
+      },
+      "spy_buy_hold_return": 0.005622796213788028,
+      "return_attribution": {
+        "arms": {
+          "consensus": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0027528526645217433,
+            "execution_cost_fraction_of_open_equity": 0.0007173610181726134,
+            "intraday_return_after_open_cost": -0.0020127389173432153,
+            "net_return": 1.668500129814454e-05,
+            "linked_net_return": 1.668500129814454e-05,
+            "reconciliation_error": 0.0
+          },
+          "consensus_market_guard": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": 0.0,
+            "linked_net_return": 0.0,
+            "reconciliation_error": 0.0
+          },
+          "consensus_breadth_guard": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0,
+            "execution_cost_fraction_of_open_equity": 0.0,
+            "intraday_return_after_open_cost": 0.0,
+            "net_return": 0.0,
+            "linked_net_return": 0.0,
+            "reconciliation_error": 0.0
+          },
+          "classic_12_1_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": 0.00319343121530391,
+            "execution_cost_fraction_of_open_equity": 0.0022718734315177696,
+            "intraday_return_after_open_cost": -0.001825649887949643,
+            "net_return": -0.0009130163723413132,
+            "linked_net_return": -0.0009130163723410911,
+            "reconciliation_error": 2.220446049250313e-16
+          },
+          "consensus_band_3x": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0027528526645217433,
+            "execution_cost_fraction_of_open_equity": 0.00022683933006845111,
+            "intraday_return_after_open_cost": -0.0025707042719490536,
+            "net_return": -5.1807420730076714e-05,
+            "linked_net_return": -5.180742072996569e-05,
+            "reconciliation_error": 1.1102230246251565e-16
+          },
+          "consensus_no_rank_exit": {
+            "status": "attributed",
+            "overnight_gross_return": 0.0027528526645215212,
+            "execution_cost_fraction_of_open_equity": 0.00022683933006845114,
+            "intraday_return_after_open_cost": -0.0025707042719490536,
+            "net_return": -5.1807420730187737e-05,
+            "linked_net_return": -5.1807420730187737e-05,
+            "reconciliation_error": 0.0
+          },
+          "share_turnover_hold5": {
+            "status": "attributed",
+            "overnight_gross_return": 0.00611144291301291,
+            "execution_cost_fraction_of_open_equity": 0.001767298294398357,
+            "intraday_return_after_open_cost": -0.0072232915212762094,
+            "net_return": -0.002921248651376329,
+            "linked_net_return": -0.002921248651376329,
+            "reconciliation_error": 0.0
+          },
+          "share_turnover_hold10": {
+            "status": "attributed",
+            "overnight_gross_return": 0.00611144291301291,
+            "execution_cost_fraction_of_open_equity": 0.001767298294398357,
+            "intraday_return_after_open_cost": -0.0072232915212762094,
+            "net_return": -0.002921248651376329,
+            "linked_net_return": -0.002921248651376329,
+            "reconciliation_error": 0.0
+          },
+          "share_turnover_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": 0.00611144291301291,
+            "execution_cost_fraction_of_open_equity": 0.001767298294398357,
+            "intraday_return_after_open_cost": -0.0072232915212762094,
+            "net_return": -0.002921248651376329,
+            "linked_net_return": -0.002921248651376329,
+            "reconciliation_error": 0.0
+          },
+          "short_volume_hold5": {
+            "status": "attributed",
+            "overnight_gross_return": 0.004119656186131859,
+            "execution_cost_fraction_of_open_equity": 0.0007373663460024653,
+            "intraday_return_after_open_cost": -0.0012129434818728413,
+            "net_return": 0.002162209820565808,
+            "linked_net_return": 0.002162209820565808,
+            "reconciliation_error": 0.0
+          },
+          "short_volume_hold10": {
+            "status": "attributed",
+            "overnight_gross_return": 0.004119656186131859,
+            "execution_cost_fraction_of_open_equity": 0.0007373663460024653,
+            "intraday_return_after_open_cost": -0.0012129434818728413,
+            "net_return": 0.002162209820565808,
+            "linked_net_return": 0.002162209820565808,
+            "reconciliation_error": 0.0
+          },
+          "short_volume_hold21": {
+            "status": "attributed",
+            "overnight_gross_return": 0.004119656186131859,
+            "execution_cost_fraction_of_open_equity": 0.0007373663460024653,
+            "intraday_return_after_open_cost": -0.0012129434818728413,
+            "net_return": 0.002162209820565808,
+            "linked_net_return": 0.002162209820565808,
+            "reconciliation_error": 0.0
+          }
+        },
+        "spy_buy_hold": {
+          "status": "attributed",
+          "overnight_gross_return": 0.005430391024738412,
+          "execution_cost_fraction_of_open_equity": 0.0,
+          "intraday_return_after_open_cost": 0.0001913659968577619,
+          "net_return": 0.005622796213788028,
+          "linked_net_return": 0.005622796213788028,
+          "reconciliation_error": 0.0
+        }
+      },
+      "primary_net_excess_vs_spy": -0.005606111212489884,
+      "primary_exits_at_open": 1,
+      "prior_market_risk_on": false
+    }
+  ],
+  "diagnostic_all_sessions": {
+    "primary_consensus": {
+      "sessions": 18,
+      "cumulative_return": -0.013279270822654565,
+      "annualized_return": -0.17068498534456789,
+      "annualized_volatility": 0.13347785815427216,
+      "sharpe_zero_cash_benchmark": -1.3384741587187445,
+      "maximum_drawdown": -0.04991097767469821,
+      "positive_session_fraction": 0.5555555555555556
+    },
+    "market_guard_comparator": {
+      "sessions": 18,
+      "cumulative_return": 0.030201974786701724,
+      "annualized_return": 0.5167475167408493,
+      "annualized_volatility": 0.06085749682070136,
+      "sharpe_zero_cash_benchmark": 6.87917132428637,
+      "maximum_drawdown": 0.0,
+      "positive_session_fraction": 0.2222222222222222
+    },
+    "experimental_arms": {
+      "consensus_breadth_guard": {
+        "sessions": 18,
+        "cumulative_return": 0.0,
+        "annualized_return": 0.0,
+        "annualized_volatility": 0.0,
+        "sharpe_zero_cash_benchmark": null,
+        "maximum_drawdown": 0.0,
+        "positive_session_fraction": 0.0
+      },
+      "classic_12_1_hold21": {
+        "sessions": 18,
+        "cumulative_return": 0.06300424158265772,
+        "annualized_return": 1.352285135401773,
+        "annualized_volatility": 0.28489836706230803,
+        "sharpe_zero_cash_benchmark": 3.141134472294982,
+        "maximum_drawdown": -0.0895349583691949,
+        "positive_session_fraction": 0.5555555555555556
+      },
+      "consensus_band_3x": {
+        "sessions": 18,
+        "cumulative_return": -0.014638591686130797,
+        "annualized_return": -0.18653721778658228,
+        "annualized_volatility": 0.1348422195793667,
+        "sharpe_zero_cash_benchmark": -1.4666496016169122,
+        "maximum_drawdown": -0.05115484654633207,
+        "positive_session_fraction": 0.5
+      },
+      "consensus_no_rank_exit": {
+        "sessions": 18,
+        "cumulative_return": -0.007083350581459813,
+        "annualized_return": -0.09472796792229121,
+        "annualized_volatility": 0.1434634633202672,
+        "sharpe_zero_cash_benchmark": -0.6256051972666692,
+        "maximum_drawdown": -0.04541511436014156,
+        "positive_session_fraction": 0.5
+      },
+      "share_turnover_hold5": {
+        "sessions": 18,
+        "cumulative_return": 0.0028775399118645684,
+        "annualized_return": 0.041047802186823246,
+        "annualized_volatility": 0.28770328067637596,
+        "sharpe_zero_cash_benchmark": 0.27559988594717755,
+        "maximum_drawdown": -0.10149440380954367,
+        "positive_session_fraction": 0.3888888888888889
+      },
+      "share_turnover_hold10": {
+        "sessions": 18,
+        "cumulative_return": 0.0028775399118645684,
+        "annualized_return": 0.041047802186823246,
+        "annualized_volatility": 0.28770328067637596,
+        "sharpe_zero_cash_benchmark": 0.27559988594717755,
+        "maximum_drawdown": -0.10149440380954367,
+        "positive_session_fraction": 0.3888888888888889
+      },
+      "share_turnover_hold21": {
+        "sessions": 18,
+        "cumulative_return": 0.0028775399118645684,
+        "annualized_return": 0.041047802186823246,
+        "annualized_volatility": 0.28770328067637596,
+        "sharpe_zero_cash_benchmark": 0.27559988594717755,
+        "maximum_drawdown": -0.10149440380954367,
+        "positive_session_fraction": 0.3888888888888889
+      },
+      "short_volume_hold5": {
+        "sessions": 18,
+        "cumulative_return": -0.018988799285874047,
+        "annualized_return": -0.23539783460005137,
+        "annualized_volatility": 0.12047382971662848,
+        "sharpe_zero_cash_benchmark": -2.169800482052325,
+        "maximum_drawdown": -0.0520700032550655,
+        "positive_session_fraction": 0.5
+      },
+      "short_volume_hold10": {
+        "sessions": 18,
+        "cumulative_return": -0.018988799285874047,
+        "annualized_return": -0.23539783460005137,
+        "annualized_volatility": 0.12047382971662848,
+        "sharpe_zero_cash_benchmark": -2.169800482052325,
+        "maximum_drawdown": -0.0520700032550655,
+        "positive_session_fraction": 0.5
+      },
+      "short_volume_hold21": {
+        "sessions": 18,
+        "cumulative_return": -0.018988799285874047,
+        "annualized_return": -0.23539783460005137,
+        "annualized_volatility": 0.12047382971662848,
+        "sharpe_zero_cash_benchmark": -2.169800482052325,
+        "maximum_drawdown": -0.0520700032550655,
+        "positive_session_fraction": 0.5
+      }
+    },
+    "spy_buy_hold": {
+      "sessions": 18,
+      "cumulative_return": 0.037622053754690965,
+      "annualized_return": 0.6770604308304695,
+      "annualized_volatility": 0.2255078780192222,
+      "sharpe_zero_cash_benchmark": 2.4015654533232564,
+      "maximum_drawdown": -0.06846774243490794,
+      "positive_session_fraction": 0.6666666666666666
+    }
+  },
+  "diagnostic_data_gate_eligible": {
+    "experimental_arms": {
+      "consensus_breadth_guard": {
+        "sessions": 14,
+        "cumulative_return": 0.0,
+        "annualized_return": 0.0,
+        "annualized_volatility": 0.0,
+        "sharpe_zero_cash_benchmark": null,
+        "maximum_drawdown": 0.0,
+        "positive_session_fraction": 0.0
+      },
+      "classic_12_1_hold21": {
+        "sessions": 14,
+        "cumulative_return": 0.0703543673385929,
+        "annualized_return": 2.400137953347897,
+        "annualized_volatility": 0.3165037821122587,
+        "sharpe_zero_cash_benchmark": 4.022127782299433,
+        "maximum_drawdown": -0.07554035018220573,
+        "positive_session_fraction": 0.5714285714285714
+      },
+      "consensus_band_3x": {
+        "sessions": 14,
+        "cumulative_return": -0.00304976572925042,
+        "annualized_return": -0.05349560351579352,
+        "annualized_volatility": 0.14876245807929722,
+        "sharpe_zero_cash_benchmark": -0.30028989282921137,
+        "maximum_drawdown": -0.040707390266328525,
+        "positive_session_fraction": 0.5714285714285714
+      },
+      "consensus_no_rank_exit": {
+        "sessions": 14,
+        "cumulative_return": 0.004452002785705345,
+        "annualized_return": 0.08324178165715868,
+        "annualized_volatility": 0.1584665373118601,
+        "sharpe_zero_cash_benchmark": 0.5785036233141302,
+        "maximum_drawdown": -0.03504119313494969,
+        "positive_session_fraction": 0.5714285714285714
+      },
+      "share_turnover_hold5": {
+        "sessions": 14,
+        "cumulative_return": 0.0030715695049547964,
+        "annualized_return": 0.05675565705669228,
+        "annualized_volatility": 0.3266978571617746,
+        "sharpe_zero_cash_benchmark": 0.3205832334855943,
+        "maximum_drawdown": -0.09487998276585063,
+        "positive_session_fraction": 0.42857142857142855
+      },
+      "share_turnover_hold10": {
+        "sessions": 14,
+        "cumulative_return": 0.0030715695049547964,
+        "annualized_return": 0.05675565705669228,
+        "annualized_volatility": 0.3266978571617746,
+        "sharpe_zero_cash_benchmark": 0.3205832334855943,
+        "maximum_drawdown": -0.09487998276585063,
+        "positive_session_fraction": 0.42857142857142855
+      },
+      "share_turnover_hold21": {
+        "sessions": 14,
+        "cumulative_return": 0.0030715695049547964,
+        "annualized_return": 0.05675565705669228,
+        "annualized_volatility": 0.3266978571617746,
+        "sharpe_zero_cash_benchmark": 0.3205832334855943,
+        "maximum_drawdown": -0.09487998276585063,
+        "positive_session_fraction": 0.42857142857142855
+      },
+      "short_volume_hold5": {
+        "sessions": 14,
+        "cumulative_return": -0.005741652973537015,
+        "annualized_return": -0.09845704881577444,
+        "annualized_volatility": 0.1293189843707032,
+        "sharpe_zero_cash_benchmark": -0.7412772514505067,
+        "maximum_drawdown": -0.034969626086341465,
+        "positive_session_fraction": 0.5714285714285714
+      },
+      "short_volume_hold10": {
+        "sessions": 14,
+        "cumulative_return": -0.005741652973537015,
+        "annualized_return": -0.09845704881577444,
+        "annualized_volatility": 0.1293189843707032,
+        "sharpe_zero_cash_benchmark": -0.7412772514505067,
+        "maximum_drawdown": -0.034969626086341465,
+        "positive_session_fraction": 0.5714285714285714
+      },
+      "short_volume_hold21": {
+        "sessions": 14,
+        "cumulative_return": -0.005741652973537015,
+        "annualized_return": -0.09845704881577444,
+        "annualized_volatility": 0.1293189843707032,
+        "sharpe_zero_cash_benchmark": -0.7412772514505067,
+        "maximum_drawdown": -0.034969626086341465,
+        "positive_session_fraction": 0.5714285714285714
+      }
+    },
+    "method": "a transition is eligible only when the prior close had that arm's signal data and the current close valuation is complete"
+  },
+  "diagnostic_arm_comparisons": {
+    "status": "diagnostic_only_not_primary_evidence",
+    "minimum_paired_sessions": 21,
+    "minimum_family_sessions": 63,
+    "same_signal_reference_arms": {
+      "breadth_guard": "consensus_breadth_guard",
+      "consensus_banding": "consensus_band_3x",
+      "consensus_rank_exit_ablation": "consensus_no_rank_exit",
+      "classic_12_1": "classic_12_1_hold21",
+      "short_volume": "short_volume_hold21",
+      "share_turnover": "share_turnover_hold21"
+    },
+    "method": "paired stationary bootstrap for each preregistered arm; common stationary bootstrap and Benjamini-Yekutieli correction across the complete arm family",
+    "per_arm": {
+      "consensus_breadth_guard": {
+        "versus_primary_consensus": {
+          "status": "insufficient_sessions",
+          "sessions": 14,
+          "minimum_sessions": 21
+        },
+        "versus_spy": {
+          "status": "insufficient_sessions",
+          "sessions": 14,
+          "minimum_sessions": 21
+        },
+        "versus_same_signal_hold21": {
+          "status": "reference_arm",
+          "reference": "consensus_breadth_guard"
+        }
+      },
+      "classic_12_1_hold21": {
+        "versus_primary_consensus": {
+          "status": "insufficient_sessions",
+          "sessions": 14,
+          "minimum_sessions": 21
+        },
+        "versus_spy": {
+          "status": "insufficient_sessions",
+          "sessions": 14,
+          "minimum_sessions": 21
+        },
+        "versus_same_signal_hold21": {
+          "status": "reference_arm",
+          "reference": "classic_12_1_hold21"
+        }
+      },
+      "consensus_band_3x": {
+        "versus_primary_consensus": {
+          "status": "insufficient_sessions",
+          "sessions": 14,
+          "minimum_sessions": 21
+        },
+        "versus_spy": {
+          "status": "insufficient_sessions",
+          "sessions": 14,
+          "minimum_sessions": 21
+        },
+        "versus_same_signal_hold21": {
+          "status": "reference_arm",
+          "reference": "consensus_band_3x"
+        }
+      },
+      "consensus_no_rank_exit": {
+        "versus_primary_consensus": {
+          "status": "insufficient_sessions",
+          "sessions": 14,
+          "minimum_sessions": 21
+        },
+        "versus_spy": {
+          "status": "insufficient_sessions",
+          "sessions": 14,
+          "minimum_sessions": 21
+        },
+        "versus_same_signal_hold21": {
+          "status": "reference_arm",
+          "reference": "consensus_no_rank_exit"
+        }
+      },
+      "share_turnover_hold5": {
+        "versus_primary_consensus": {
+          "status": "insufficient_sessions",
+          "sessions": 14,
+          "minimum_sessions": 21
+        },
+        "versus_spy": {
+          "status": "insufficient_sessions",
+          "sessions": 14,
+          "minimum_sessions": 21
+        },
+        "versus_same_signal_hold21": {
+          "status": "insufficient_sessions",
+          "sessions": 14,
+          "minimum_sessions": 21,
+          "reference": "share_turnover_hold21"
+        }
+      },
+      "share_turnover_hold10": {
+        "versus_primary_consensus": {
+          "status": "insufficient_sessions",
+          "sessions": 14,
+          "minimum_sessions": 21
+        },
+        "versus_spy": {
+          "status": "insufficient_sessions",
+          "sessions": 14,
+          "minimum_sessions": 21
+        },
+        "versus_same_signal_hold21": {
+          "status": "insufficient_sessions",
+          "sessions": 14,
+          "minimum_sessions": 21,
+          "reference": "share_turnover_hold21"
+        }
+      },
+      "share_turnover_hold21": {
+        "versus_primary_consensus": {
+          "status": "insufficient_sessions",
+          "sessions": 14,
+          "minimum_sessions": 21
+        },
+        "versus_spy": {
+          "status": "insufficient_sessions",
+          "sessions": 14,
+          "minimum_sessions": 21
+        },
+        "versus_same_signal_hold21": {
+          "status": "reference_arm",
+          "reference": "share_turnover_hold21"
+        }
+      },
+      "short_volume_hold5": {
+        "versus_primary_consensus": {
+          "status": "insufficient_sessions",
+          "sessions": 14,
+          "minimum_sessions": 21
+        },
+        "versus_spy": {
+          "status": "insufficient_sessions",
+          "sessions": 14,
+          "minimum_sessions": 21
+        },
+        "versus_same_signal_hold21": {
+          "status": "insufficient_sessions",
+          "sessions": 14,
+          "minimum_sessions": 21,
+          "reference": "short_volume_hold21"
+        }
+      },
+      "short_volume_hold10": {
+        "versus_primary_consensus": {
+          "status": "insufficient_sessions",
+          "sessions": 14,
+          "minimum_sessions": 21
+        },
+        "versus_spy": {
+          "status": "insufficient_sessions",
+          "sessions": 14,
+          "minimum_sessions": 21
+        },
+        "versus_same_signal_hold21": {
+          "status": "insufficient_sessions",
+          "sessions": 14,
+          "minimum_sessions": 21,
+          "reference": "short_volume_hold21"
+        }
+      },
+      "short_volume_hold21": {
+        "versus_primary_consensus": {
+          "status": "insufficient_sessions",
+          "sessions": 14,
+          "minimum_sessions": 21
+        },
+        "versus_spy": {
+          "status": "insufficient_sessions",
+          "sessions": 14,
+          "minimum_sessions": 21
+        },
+        "versus_same_signal_hold21": {
+          "status": "reference_arm",
+          "reference": "short_volume_hold21"
+        }
+      }
+    },
+    "family_vs_primary_consensus": {
+      "status": "insufficient_sessions",
+      "sessions": 14,
+      "minimum_sessions": 63,
+      "benchmark": "primary_consensus"
+    }
+  },
+  "session_return_attribution": {
+    "method": "multiplicatively linked prior-close-to-open gross return, explicit open trading-cost drag, and post-cost open-to-close return; components are not additive",
+    "arms": {
+      "consensus": {
+        "sessions": 18,
+        "unavailable_sessions": 0,
+        "cumulative_overnight_gross_return": 0.021075913405741664,
+        "cumulative_execution_cost_drag": -0.027045015904166414,
+        "cumulative_intraday_after_open_cost_return": -0.006784534667807152,
+        "linked_cumulative_net_return": -0.013279270822654343,
+        "maximum_absolute_reconciliation_error": 2.220446049250313e-16
+      },
+      "consensus_market_guard": {
+        "sessions": 18,
+        "unavailable_sessions": 0,
+        "cumulative_overnight_gross_return": 0.015402913469345858,
+        "cumulative_execution_cost_drag": -0.00597499788156397,
+        "cumulative_intraday_after_open_cost_return": 0.02067309002020057,
+        "linked_cumulative_net_return": 0.030201974786701946,
+        "maximum_absolute_reconciliation_error": 2.220446049250313e-16
+      },
+      "consensus_breadth_guard": {
+        "sessions": 18,
+        "unavailable_sessions": 0,
+        "cumulative_overnight_gross_return": 0.0,
+        "cumulative_execution_cost_drag": 0.0,
+        "cumulative_intraday_after_open_cost_return": 0.0,
+        "linked_cumulative_net_return": 0.0,
+        "maximum_absolute_reconciliation_error": 0.0
+      },
+      "classic_12_1_hold21": {
+        "sessions": 18,
+        "unavailable_sessions": 0,
+        "cumulative_overnight_gross_return": 0.045056606306019376,
+        "cumulative_execution_cost_drag": -0.029953593798462963,
+        "cumulative_intraday_after_open_cost_return": 0.04858265935731132,
+        "linked_cumulative_net_return": 0.06300424158265794,
+        "maximum_absolute_reconciliation_error": 2.220446049250313e-16
+      },
+      "consensus_band_3x": {
+        "sessions": 18,
+        "unavailable_sessions": 0,
+        "cumulative_overnight_gross_return": 0.021327618372394275,
+        "cumulative_execution_cost_drag": -0.02462987247402293,
+        "cumulative_intraday_after_open_cost_return": -0.010852579862621115,
+        "linked_cumulative_net_return": -0.014638591686130575,
+        "maximum_absolute_reconciliation_error": 2.220446049250313e-16
+      },
+      "consensus_no_rank_exit": {
+        "sessions": 18,
+        "unavailable_sessions": 0,
+        "cumulative_overnight_gross_return": 0.015856871270512718,
+        "cumulative_execution_cost_drag": -0.024141669421235523,
+        "cumulative_intraday_after_open_cost_return": 0.001598110713123102,
+        "linked_cumulative_net_return": -0.007083350581459258,
+        "maximum_absolute_reconciliation_error": 2.220446049250313e-16
+      },
+      "share_turnover_hold5": {
+        "sessions": 18,
+        "unavailable_sessions": 0,
+        "cumulative_overnight_gross_return": 0.02941459158534654,
+        "cumulative_execution_cost_drag": -0.04173233174508639,
+        "cumulative_intraday_after_open_cost_return": 0.016648325794445196,
+        "linked_cumulative_net_return": 0.0028775399118645684,
+        "maximum_absolute_reconciliation_error": 2.220446049250313e-16
+      },
+      "share_turnover_hold10": {
+        "sessions": 18,
+        "unavailable_sessions": 0,
+        "cumulative_overnight_gross_return": 0.02941459158534654,
+        "cumulative_execution_cost_drag": -0.04173233174508639,
+        "cumulative_intraday_after_open_cost_return": 0.016648325794445196,
+        "linked_cumulative_net_return": 0.0028775399118645684,
+        "maximum_absolute_reconciliation_error": 2.220446049250313e-16
+      },
+      "share_turnover_hold21": {
+        "sessions": 18,
+        "unavailable_sessions": 0,
+        "cumulative_overnight_gross_return": 0.02941459158534654,
+        "cumulative_execution_cost_drag": -0.04173233174508639,
+        "cumulative_intraday_after_open_cost_return": 0.016648325794445196,
+        "linked_cumulative_net_return": 0.0028775399118645684,
+        "maximum_absolute_reconciliation_error": 2.220446049250313e-16
+      },
+      "short_volume_hold5": {
+        "sessions": 18,
+        "unavailable_sessions": 0,
+        "cumulative_overnight_gross_return": 0.015032127162349918,
+        "cumulative_execution_cost_drag": -0.024195234415585465,
+        "cumulative_intraday_after_open_cost_return": -0.009552995797629138,
+        "linked_cumulative_net_return": -0.01898879928587316,
+        "maximum_absolute_reconciliation_error": 2.220446049250313e-16
+      },
+      "short_volume_hold10": {
+        "sessions": 18,
+        "unavailable_sessions": 0,
+        "cumulative_overnight_gross_return": 0.015032127162349918,
+        "cumulative_execution_cost_drag": -0.024195234415585465,
+        "cumulative_intraday_after_open_cost_return": -0.009552995797629138,
+        "linked_cumulative_net_return": -0.01898879928587316,
+        "maximum_absolute_reconciliation_error": 2.220446049250313e-16
+      },
+      "short_volume_hold21": {
+        "sessions": 18,
+        "unavailable_sessions": 0,
+        "cumulative_overnight_gross_return": 0.015032127162349918,
+        "cumulative_execution_cost_drag": -0.024195234415585465,
+        "cumulative_intraday_after_open_cost_return": -0.009552995797629138,
+        "linked_cumulative_net_return": -0.01898879928587316,
+        "maximum_absolute_reconciliation_error": 2.220446049250313e-16
+      }
+    },
+    "spy_buy_hold": {
+      "sessions": 18,
+      "unavailable_sessions": 0,
+      "cumulative_overnight_gross_return": 0.017791467456486965,
+      "cumulative_execution_cost_drag": -0.0024937655860348684,
+      "cumulative_intraday_after_open_cost_return": 0.022032648287601653,
+      "linked_cumulative_net_return": 0.03762205375469141,
+      "maximum_absolute_reconciliation_error": 2.220446049250313e-16
+    }
+  },
+  "eligible_original_gate_only": {
+    "sessions": 0,
+    "completed_exits": 0,
+    "risk_off_sessions": 0,
+    "primary_consensus": {
+      "sessions": 0,
+      "cumulative_return": null,
+      "annualized_return": null,
+      "annualized_volatility": null,
+      "sharpe_zero_cash_benchmark": null,
+      "maximum_drawdown": null,
+      "positive_session_fraction": null
+    },
+    "spy_buy_hold": {
+      "sessions": 0,
+      "cumulative_return": null,
+      "annualized_return": null,
+      "annualized_volatility": null,
+      "sharpe_zero_cash_benchmark": null,
+      "maximum_drawdown": null,
+      "positive_session_fraction": null
+    },
+    "paired_stationary_bootstrap": null
+  },
+  "rolling_policy_horizons": {
+    "status": "evaluated",
+    "method": "policy equity from the next open before that open's costs to the horizon close; every intervening prior-decision gate and current valuation must pass",
+    "by_horizon": {
+      "5": {
+        "matured_windows": 14,
+        "eligible_windows": 0,
+        "mean_primary_policy_net_return": null,
+        "mean_spy_same_window_return": null,
+        "mean_net_excess_vs_spy": null,
+        "positive_excess_fraction": null,
+        "windows": [
+          {
+            "decision_close": "2026-11-24",
+            "entry_open_session": "2026-11-25",
+            "exit_close_session": "2026-12-02",
+            "eligible": false,
+            "primary_policy_net_return": 0.003196120455361884,
+            "spy_same_window_return": 0.04809076927348932,
+            "net_excess_vs_spy": -0.044894648818127436
+          },
+          {
+            "decision_close": "2026-11-25",
+            "entry_open_session": "2026-11-27",
+            "exit_close_session": "2026-12-03",
+            "eligible": false,
+            "primary_policy_net_return": 0.014131443524606269,
+            "spy_same_window_return": 0.01581112876891777,
+            "net_excess_vs_spy": -0.0016796852443115018
+          },
+          {
+            "decision_close": "2026-11-27",
+            "entry_open_session": "2026-11-30",
+            "exit_close_session": "2026-12-04",
+            "eligible": false,
+            "primary_policy_net_return": 0.013540459360936952,
+            "spy_same_window_return": -0.007605127912941323,
+            "net_excess_vs_spy": 0.021145587273878275
+          },
+          {
+            "decision_close": "2026-11-30",
+            "entry_open_session": "2026-12-01",
+            "exit_close_session": "2026-12-07",
+            "eligible": false,
+            "primary_policy_net_return": 0.006360527791419601,
+            "spy_same_window_return": -0.021995810589038656,
+            "net_excess_vs_spy": 0.028356338380458257
+          },
+          {
+            "decision_close": "2026-12-01",
+            "entry_open_session": "2026-12-02",
+            "exit_close_session": "2026-12-08",
+            "eligible": false,
+            "primary_policy_net_return": 0.009272379835242317,
+            "spy_same_window_return": -0.02086375852585487,
+            "net_excess_vs_spy": 0.030136138361097187
+          },
+          {
+            "decision_close": "2026-12-02",
+            "entry_open_session": "2026-12-03",
+            "exit_close_session": "2026-12-09",
+            "eligible": false,
+            "primary_policy_net_return": -0.014985333018176838,
+            "spy_same_window_return": -0.013855316508908477,
+            "net_excess_vs_spy": -0.0011300165092683612
+          },
+          {
+            "decision_close": "2026-12-03",
+            "entry_open_session": "2026-12-04",
+            "exit_close_session": "2026-12-10",
+            "eligible": false,
+            "primary_policy_net_return": -0.03808446396361642,
+            "spy_same_window_return": -0.044086513039103936,
+            "net_excess_vs_spy": 0.006002049075487514
+          },
+          {
+            "decision_close": "2026-12-04",
+            "entry_open_session": "2026-12-07",
+            "exit_close_session": "2026-12-11",
+            "eligible": false,
+            "primary_policy_net_return": -0.04371959188486696,
+            "spy_same_window_return": -0.02942476565216101,
+            "net_excess_vs_spy": -0.014294826232705948
+          },
+          {
+            "decision_close": "2026-12-07",
+            "entry_open_session": "2026-12-08",
+            "exit_close_session": "2026-12-14",
+            "eligible": false,
+            "primary_policy_net_return": -0.03168620537571265,
+            "spy_same_window_return": -0.03749251247219243,
+            "net_excess_vs_spy": 0.005806307096479779
+          },
+          {
+            "decision_close": "2026-12-08",
+            "entry_open_session": "2026-12-09",
+            "exit_close_session": "2026-12-15",
+            "eligible": false,
+            "primary_policy_net_return": -0.02483154557057332,
+            "spy_same_window_return": -0.048969977294196276,
+            "net_excess_vs_spy": 0.024138431723622955
+          },
+          {
+            "decision_close": "2026-12-09",
+            "entry_open_session": "2026-12-10",
+            "exit_close_session": "2026-12-16",
+            "eligible": false,
+            "primary_policy_net_return": -0.01889137760785997,
+            "spy_same_window_return": -0.032795743233028696,
+            "net_excess_vs_spy": 0.013904365625168724
+          },
+          {
+            "decision_close": "2026-12-10",
+            "entry_open_session": "2026-12-11",
+            "exit_close_session": "2026-12-17",
+            "eligible": false,
+            "primary_policy_net_return": -0.005377097354732241,
+            "spy_same_window_return": 0.020640004294862235,
+            "net_excess_vs_spy": -0.026017101649594476
+          },
+          {
+            "decision_close": "2026-12-11",
+            "entry_open_session": "2026-12-14",
+            "exit_close_session": "2026-12-18",
+            "eligible": false,
+            "primary_policy_net_return": 0.008940644529912278,
+            "spy_same_window_return": 0.025476767691765767,
+            "net_excess_vs_spy": -0.01653612316185349
+          },
+          {
+            "decision_close": "2026-12-14",
+            "entry_open_session": "2026-12-15",
+            "exit_close_session": "2026-12-21",
+            "eligible": false,
+            "primary_policy_net_return": 0.015161722291453295,
+            "spy_same_window_return": 0.04065580183976025,
+            "net_excess_vs_spy": -0.025494079548306958
+          }
+        ]
+      },
+      "21": {
+        "matured_windows": 0,
+        "eligible_windows": 0,
+        "mean_primary_policy_net_return": null,
+        "mean_spy_same_window_return": null,
+        "mean_net_excess_vs_spy": null,
+        "positive_excess_fraction": null,
+        "windows": []
+      },
+      "63": {
+        "matured_windows": 0,
+        "eligible_windows": 0,
+        "mean_primary_policy_net_return": null,
+        "mean_spy_same_window_return": null,
+        "mean_net_excess_vs_spy": null,
+        "positive_excess_fraction": null,
+        "windows": []
+      }
+    }
+  },
+  "readiness": {
+    "status": "insufficient_prospective_evidence",
+    "minimum_eligible_sessions": 126,
+    "minimum_completed_exits": 30,
+    "minimum_risk_off_sessions": 10,
+    "reasons": [
+      "minimum_eligible_sessions_not_met",
+      "minimum_completed_exits_not_met",
+      "minimum_risk_off_sessions_not_met"
+    ]
+  },
+  "evaluated_at_utc": "2026-12-22T14:28:14.054111+00:00",
+  "record_sha256": "26c2e682cf3f82c242ace0a34f8faaf4243dc621d4ff4247a13e69ab45bdf3e1"
+}
