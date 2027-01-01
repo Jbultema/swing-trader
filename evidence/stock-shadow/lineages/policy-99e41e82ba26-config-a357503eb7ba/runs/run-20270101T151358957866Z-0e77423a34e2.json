@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "record_type": "stock_shadow_automation_run",
+  "recorded_at_utc": "2027-01-01T15:13:58.957866+00:00",
+  "status": "state_recorded",
+  "lineage_id": "policy-99e41e82ba26-config-a357503eb7ba",
+  "session": "2026-12-31",
+  "state": "state-20261231-20270101T151358957866Z-c108f67ead8f.json",
+  "state_record_sha256": "c108f67ead8f2d33be9f42efe9386d00413f4d122dbc0f3718ec730ea1b44131",
+  "evaluation": "evaluation-20270101T151358957866Z-41315da5df52.json",
+  "evaluation_file_sha256": "0fa47cdc1065c6c57efacde7329ff56197d4285e3c6d7183822a2d3a7a554892",
+  "candidate": "candidates-20270101T151358957866Z-7665cb47c4b8.json",
+  "candidate_record_sha256": "7665cb47c4b87d1f0ce48641b6e9271e2a724b6fb8908ee9878a3d1e32a899d4",
+  "share_manifest": "shares-outstanding-20270101T151358957866Z-4f1d6323cdc2.manifest.json",
+  "share_manifest_file_sha256": "5047efb901cca90bab53f36b17b2c7812fd80731efb3f67bd543a2be36df31af",
+  "share_status": "passed_experimental_signal",
+  "alpha_status": "key_not_configured",
+  "earnings_status": "key_not_configured",
+  "finra_status": "passed_experimental_context_only",
+  "finra_activity": "finra-activity-20261231-20270101T151358957866Z-226ea773c245.manifest.json",
+  "finra_activity_file_sha256": "6abbbf091c9c8529cb30c238f29871f2e904a8a9d71b4777497c311ca7e17dba",
+  "sec_status": "failed_nonblocking_experimental",
+  "sec_events": null,
+  "sec_events_file_sha256": null,
+  "diagnostics": [
+    {
+      "step": "sec_filing_events",
+      "error": "SEC submissions are unavailable for CIK 0000003570: 403 Client Error: Forbidden for url: https://data.sec.gov/submissions/CIK0000003570.json"
+    }
+  ],
+  "gap_recovery_states": [],
+  "gap_recovery_sessions": [],
+  "gap_recovery_policy": null,
+  "data_cost_policy": "no_paid_sources",
+  "action_authorized": false,
+  "record_sha256": "0e77423a34e2db97044c729805aef21750919e8f797062d6d9887df6937d509c"
+}
