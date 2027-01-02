@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "record_type": "stock_shadow_automation_run",
+  "recorded_at_utc": "2027-01-02T13:57:25.347196+00:00",
+  "status": "no_new_completed_session",
+  "lineage_id": "policy-99e41e82ba26-config-a357503eb7ba",
+  "session": "2026-12-31",
+  "previous_state": "state-20261231-20270101T151358957866Z-c108f67ead8f.json",
+  "finra_status": "not_retried_missing_bound_inputs",
+  "finra_activity": null,
+  "finra_activity_file_sha256": null,
+  "sec_status": "not_retried_missing_bound_inputs",
+  "sec_events": null,
+  "sec_events_file_sha256": null,
+  "diagnostics": [],
+  "data_cost_policy": "no_paid_sources",
+  "action_authorized": false,
+  "record_sha256": "2e240f6eae1a02bd7da84fc7fb9809c7169dd4a20927bb2bc2c6a6fe0c3fdc40"
+}
